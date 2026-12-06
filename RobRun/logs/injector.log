@@ -1,0 +1,1356 @@
+[12/06/2026 14:01:10] Starting driver installation
+[12/06/2026 14:01:10] Starting driver installation
+[12/06/2026 14:01:10] Successfully opened driver handle
+
+[12/06/2026 14:01:10] Successfully opened driver handle
+
+[12/06/2026 14:01:10] [dbg] NtQueryObject st=0xC00000BB
+[12/06/2026 14:01:10] [dbg] NtQueryObject st=0xC00000BB
+[12/06/2026 14:01:10] [dbg] NtDevIoctl bytes: 4C 8B D1 B8 07 00 00 00
+[12/06/2026 14:01:10] [dbg] NtDevIoctl bytes: 4C 8B D1 B8 07 00 00 00
+[12/06/2026 14:01:10] [dbg] handle=0000000000000170 fileType=0 sizeof(c_command)=144 seed=0x94EBA124
+[12/06/2026 14:01:10] [dbg] handle=0000000000000170 fileType=0 sizeof(c_command)=144 seed=0x94EBA124
+[12/06/2026 14:01:10] Searching for process
+[12/06/2026 14:01:10] Searching for process
+[12/06/2026 14:02:11] Process PID: 6780
+[12/06/2026 14:02:11] Process PID: 6780
+[12/06/2026 14:02:11] kernel open_process OK (driver)
+[12/06/2026 14:02:11] kernel open_process OK (driver)
+[12/06/2026 14:02:11] Handle: 178
+[12/06/2026 14:02:11] Handle: 178
+[12/06/2026 14:02:11] [dbg] get_eprocess pid=6780
+[12/06/2026 14:02:11] [dbg] get_eprocess pid=6780
+[12/06/2026 14:02:11] [dbg] status=0x00000000 m_process=FFFF80863436E080 m_pid=6780 completed=1
+[12/06/2026 14:02:11] [dbg] status=0x00000000 m_process=FFFF80863436E080 m_pid=6780 completed=1
+[12/06/2026 14:02:11] EProcess: ffff80863436e080
+[12/06/2026 14:02:11] EProcess: ffff80863436e080
+[12/06/2026 14:02:11] Base Address: 7ff6950d0000
+[12/06/2026 14:02:11] Base Address: 7ff6950d0000
+[12/06/2026 14:02:11] [dbg] get_dtb source=1 base=0x7FF6950D0000 dtb=0x43E2DF000 status=0x00000000
+[12/06/2026 14:02:11] [dbg] get_dtb source=1 base=0x7FF6950D0000 dtb=0x43E2DF000 status=0x00000000
+[12/06/2026 14:02:11] Found DTB: 43e2df000, MS: 0.000017
+[12/06/2026 14:02:11] Found DTB: 43e2df000, MS: 0.000017
+[12/06/2026 14:02:11] Successfully found process (kernel path: open_process+get_eprocess+get_base+get_dtb)
+
+[12/06/2026 14:02:11] Successfully found process (kernel path: open_process+get_eprocess+get_base+get_dtb)
+
+[12/06/2026 14:02:11] Starting payload mapping process
+[12/06/2026 14:02:11] Starting payload mapping process
+[12/06/2026 14:02:11] Successfully loaded file: Kazei.dll (Size: 0x226600)
+[12/06/2026 14:02:11] Successfully loaded file: Kazei.dll (Size: 0x226600)
+[12/06/2026 14:02:11] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CCAA0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:02:11] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CCAA0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:02:11] PE allocated at: 0x1e0ccaa0000, Size=0x3ed000
+[12/06/2026 14:02:11] PE allocated at: 0x1e0ccaa0000, Size=0x3ed000
+[12/06/2026 14:02:11] PE page at: 0x407725000, Size=0x1000
+[12/06/2026 14:02:11] PE page at: 0x407725000, Size=0x1000
+[12/06/2026 14:02:11] Initialized 1 module mappings from PDB information
+[12/06/2026 14:02:11] Initialized 1 module mappings from PDB information
+[12/06/2026 14:02:11] No valid mapping found for module KERNEL32.dll, using original name
+[12/06/2026 14:02:11] No valid mapping found for module KERNEL32.dll, using original name
+[12/06/2026 14:02:11] Target is missing KERNEL32.dll; aborting before sections are written
+[12/06/2026 14:02:11] Target is missing KERNEL32.dll; aborting before sections are written
+[12/06/2026 14:02:11] Failed to map imports
+[12/06/2026 14:02:11] Failed to map imports
+[12/06/2026 14:09:34] Starting driver installation
+[12/06/2026 14:09:34] Starting driver installation
+[12/06/2026 14:09:34] Successfully opened driver handle
+
+[12/06/2026 14:09:34] Successfully opened driver handle
+
+[12/06/2026 14:09:34] [dbg] NtQueryObject st=0xC00000BB
+[12/06/2026 14:09:34] [dbg] NtQueryObject st=0xC00000BB
+[12/06/2026 14:09:34] [dbg] NtDevIoctl bytes: 4C 8B D1 B8 07 00 00 00
+[12/06/2026 14:09:34] [dbg] NtDevIoctl bytes: 4C 8B D1 B8 07 00 00 00
+[12/06/2026 14:09:34] [dbg] handle=0000000000000154 fileType=0 sizeof(c_command)=144 seed=0x94EBA124
+[12/06/2026 14:09:34] [dbg] handle=0000000000000154 fileType=0 sizeof(c_command)=144 seed=0x94EBA124
+[12/06/2026 14:09:34] Searching for process
+[12/06/2026 14:09:34] Searching for process
+[12/06/2026 14:09:34] Process PID: 6780
+[12/06/2026 14:09:34] Process PID: 6780
+[12/06/2026 14:09:34] kernel open_process OK (driver)
+[12/06/2026 14:09:34] kernel open_process OK (driver)
+[12/06/2026 14:09:34] Handle: 158
+[12/06/2026 14:09:34] Handle: 158
+[12/06/2026 14:09:34] [dbg] get_eprocess pid=6780
+[12/06/2026 14:09:34] [dbg] get_eprocess pid=6780
+[12/06/2026 14:09:34] [dbg] status=0x00000000 m_process=FFFF80863436E080 m_pid=6780 completed=1
+[12/06/2026 14:09:34] [dbg] status=0x00000000 m_process=FFFF80863436E080 m_pid=6780 completed=1
+[12/06/2026 14:09:34] EProcess: ffff80863436e080
+[12/06/2026 14:09:34] EProcess: ffff80863436e080
+[12/06/2026 14:09:34] Base Address: 7ff6950d0000
+[12/06/2026 14:09:34] Base Address: 7ff6950d0000
+[12/06/2026 14:09:34] [dbg] get_dtb source=1 base=0x7FF6950D0000 dtb=0x43E2DF000 status=0x00000000
+[12/06/2026 14:09:34] [dbg] get_dtb source=1 base=0x7FF6950D0000 dtb=0x43E2DF000 status=0x00000000
+[12/06/2026 14:09:34] Found DTB: 43e2df000, MS: 0.000017
+[12/06/2026 14:09:34] Found DTB: 43e2df000, MS: 0.000017
+[12/06/2026 14:09:34] Successfully found process (kernel path: open_process+get_eprocess+get_base+get_dtb)
+
+[12/06/2026 14:09:34] Successfully found process (kernel path: open_process+get_eprocess+get_base+get_dtb)
+
+[12/06/2026 14:09:34] Starting payload mapping process
+[12/06/2026 14:09:34] Starting payload mapping process
+[12/06/2026 14:09:34] Successfully loaded file: Kazei.dll (Size: 0x226600)
+[12/06/2026 14:09:34] Successfully loaded file: Kazei.dll (Size: 0x226600)
+[12/06/2026 14:09:34] [dbg] allocate_virtual status=0x00000000 addr=0x1E3D2A80000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:34] [dbg] allocate_virtual status=0x00000000 addr=0x1E3D2A80000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:34] PE allocated at: 0x1e3d2a80000, Size=0x3ed000
+[12/06/2026 14:09:34] PE allocated at: 0x1e3d2a80000, Size=0x3ed000
+[12/06/2026 14:09:34] PE page at: 0x44c113000, Size=0x1000
+[12/06/2026 14:09:34] PE page at: 0x44c113000, Size=0x1000
+[12/06/2026 14:09:34] Import module KERNEL32.dll             local 0x7ff9bc8e0000 remote 0x7ff9bc8e0000
+[12/06/2026 14:09:34] Import module KERNEL32.dll             local 0x7ff9bc8e0000 remote 0x7ff9bc8e0000
+[12/06/2026 14:09:34] Import module USER32.dll               local 0x7ff9bca80000 remote 0x7ff9bca80000
+[12/06/2026 14:09:34] Import module USER32.dll               local 0x7ff9bca80000 remote 0x7ff9bca80000
+[12/06/2026 14:09:34] Import module SHELL32.dll              local 0x7ff9bad60000 remote 0x7ff9bad60000
+[12/06/2026 14:09:34] Import module SHELL32.dll              local 0x7ff9bad60000 remote 0x7ff9bad60000
+[12/06/2026 14:09:34] Import module WINMM.dll                local 0x7ff9a71d0000 remote 0x7ff9a71d0000
+[12/06/2026 14:09:34] Import module WINMM.dll                local 0x7ff9a71d0000 remote 0x7ff9a71d0000
+[12/06/2026 14:09:34] Import module IMM32.dll                local 0x7ff9bc9b0000 remote 0x7ff9bc9b0000
+[12/06/2026 14:09:34] Import module IMM32.dll                local 0x7ff9bc9b0000 remote 0x7ff9bc9b0000
+[12/06/2026 14:09:34] Processed 175 imports from 5 modules
+[12/06/2026 14:09:34] Processed 175 imports from 5 modules
+[12/06/2026 14:09:34] No delayed imports to resolve
+[12/06/2026 14:09:34] No delayed imports to resolve
+[12/06/2026 14:09:34] Wrote section .text    (0x000001D854108460 -> 0x000001E3D2A81000)
+[12/06/2026 14:09:34] Wrote section .text    (0x000001D854108460 -> 0x000001E3D2A81000)
+[12/06/2026 14:09:34] Wrote section .rdata   (0x000001D8541D8060 -> 0x000001E3D2B51000)
+[12/06/2026 14:09:34] Wrote section .rdata   (0x000001D8541D8060 -> 0x000001E3D2B51000)
+[12/06/2026 14:09:34] Wrote section .data    (0x000001D85431FC60 -> 0x000001E3D2C99000)
+[12/06/2026 14:09:34] Wrote section .data    (0x000001D85431FC60 -> 0x000001E3D2C99000)
+[12/06/2026 14:09:34] Wrote section .pdata   (0x000001D854321E60 -> 0x000001E3D2E5E000)
+[12/06/2026 14:09:34] Wrote section .pdata   (0x000001D854321E60 -> 0x000001E3D2E5E000)
+[12/06/2026 14:09:34] Wrote section _RDATA   (0x000001D85432B060 -> 0x000001E3D2E68000)
+[12/06/2026 14:09:34] Wrote section _RDATA   (0x000001D85432B060 -> 0x000001E3D2E68000)
+[12/06/2026 14:09:34] Wrote section .fptable (0x000001D85432D460 -> 0x000001E3D2E6B000)
+[12/06/2026 14:09:34] Wrote section .fptable (0x000001D85432D460 -> 0x000001E3D2E6B000)
+[12/06/2026 14:09:34] Wrote section .reloc   (0x000001D85432D660 -> 0x000001E3D2E6C000)
+[12/06/2026 14:09:34] Wrote section .reloc   (0x000001D85432D660 -> 0x000001E3D2E6C000)
+[12/06/2026 14:09:34] Processed 1813 relocations
+[12/06/2026 14:09:34] Processed 1813 relocations
+[12/06/2026 14:09:34] Entry bytes: 40 53 41 54 41 55 48 83 EC 30 48 8B D9 4D 8B E1 
+[12/06/2026 14:09:34] Entry bytes: 40 53 41 54 41 55 48 83 EC 30 48 8B D9 4D 8B E1 
+[12/06/2026 14:09:34] Module preparation completed successfully
+
+[12/06/2026 14:09:34] Module preparation completed successfully
+
+[12/06/2026 14:09:34] No Present pointer in hook data yet.
+[12/06/2026 14:09:34] No Present pointer in hook data yet.
+[12/06/2026 14:09:34] Locating IDXGISwapChain::Present in the target.
+[12/06/2026 14:09:34] Locating IDXGISwapChain::Present in the target.
+[12/06/2026 14:09:39] 12 Present/Present1 candidate slot(s) queued.
+[12/06/2026 14:09:39] 12 Present/Present1 candidate slot(s) queued.
+[12/06/2026 14:09:39] Waiting for module initialization
+[12/06/2026 14:09:39] Waiting for module initialization
+[12/06/2026 14:09:39] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BBE0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:39] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BBE0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:39] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:39] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:39] Shellcode initialization complete:
+[12/06/2026 14:09:39] Shellcode initialization complete:
+[12/06/2026 14:09:39]   - Inject address: 0x7FF9B71BB060
+[12/06/2026 14:09:39]   - Inject address: 0x7FF9B71BB060
+[12/06/2026 14:09:39]   - Original target: 0x7FF9B71127C0
+[12/06/2026 14:09:39]   - Original target: 0x7FF9B71127C0
+[12/06/2026 14:09:39]   - Entrypoint: 0x1E3D2A82540
+[12/06/2026 14:09:39]   - Entrypoint: 0x1E3D2A82540
+[12/06/2026 14:09:39] Successfully initializated shellcode
+
+[12/06/2026 14:09:39] Successfully initializated shellcode
+
+[12/06/2026 14:09:39] Probing slot 1/12 at 0x7FF9B71BB060 -> 0x7FF9B71127C0 (dxgi.dll).
+[12/06/2026 14:09:39] Probing slot 1/12 at 0x7FF9B71BB060 -> 0x7FF9B71127C0 (dxgi.dll).
+[12/06/2026 14:09:40] Slot 0x7FF9B71BB060 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:09:40] Slot 0x7FF9B71BB060 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:09:40] Restoring shared dxgi Present slot 0x7FF9B71BB060 (0x1E31BC20000 -> 0x7FF9B71127C0).
+[12/06/2026 14:09:40] Restoring shared dxgi Present slot 0x7FF9B71BB060 (0x1E31BC20000 -> 0x7FF9B71127C0).
+[12/06/2026 14:09:40] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BBE0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:40] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BBE0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:40] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:40] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:40] Shellcode initialization complete:
+[12/06/2026 14:09:40] Shellcode initialization complete:
+[12/06/2026 14:09:40]   - Inject address: 0x7FF9B71BEDC0
+[12/06/2026 14:09:40]   - Inject address: 0x7FF9B71BEDC0
+[12/06/2026 14:09:40]   - Original target: 0x7FF9B710F110
+[12/06/2026 14:09:40]   - Original target: 0x7FF9B710F110
+[12/06/2026 14:09:40]   - Entrypoint: 0x1E3D2A82540
+[12/06/2026 14:09:40]   - Entrypoint: 0x1E3D2A82540
+[12/06/2026 14:09:40] Successfully initializated shellcode
+
+[12/06/2026 14:09:40] Successfully initializated shellcode
+
+[12/06/2026 14:09:40] Probing slot 2/12 at 0x7FF9B71BEDC0 -> 0x7FF9B710F110 (dxgi.dll).
+[12/06/2026 14:09:40] Probing slot 2/12 at 0x7FF9B71BEDC0 -> 0x7FF9B710F110 (dxgi.dll).
+[12/06/2026 14:09:42] Slot 0x7FF9B71BEDC0 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:09:42] Slot 0x7FF9B71BEDC0 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:09:42] Restoring shared dxgi Present slot 0x7FF9B71BEDC0 (0x1E31BC20000 -> 0x7FF9B710F110).
+[12/06/2026 14:09:42] Restoring shared dxgi Present slot 0x7FF9B71BEDC0 (0x1E31BC20000 -> 0x7FF9B710F110).
+[12/06/2026 14:09:42] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BBE0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:42] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BBE0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:42] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:42] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:42] Shellcode initialization complete:
+[12/06/2026 14:09:42] Shellcode initialization complete:
+[12/06/2026 14:09:42]   - Inject address: 0x7FF9B71BEEE0
+[12/06/2026 14:09:42]   - Inject address: 0x7FF9B71BEEE0
+[12/06/2026 14:09:42]   - Original target: 0x7FF9B7139430
+[12/06/2026 14:09:42]   - Original target: 0x7FF9B7139430
+[12/06/2026 14:09:42]   - Entrypoint: 0x1E3D2A82540
+[12/06/2026 14:09:42]   - Entrypoint: 0x1E3D2A82540
+[12/06/2026 14:09:42] Successfully initializated shellcode
+
+[12/06/2026 14:09:42] Successfully initializated shellcode
+
+[12/06/2026 14:09:42] Probing slot 3/12 at 0x7FF9B71BEEE0 -> 0x7FF9B7139430 (dxgi.dll).
+[12/06/2026 14:09:42] Probing slot 3/12 at 0x7FF9B71BEEE0 -> 0x7FF9B7139430 (dxgi.dll).
+[12/06/2026 14:09:44] Slot 0x7FF9B71BEEE0 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:09:44] Slot 0x7FF9B71BEEE0 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:09:44] Restoring shared dxgi Present slot 0x7FF9B71BEEE0 (0x1E31BC20000 -> 0x7FF9B7139430).
+[12/06/2026 14:09:44] Restoring shared dxgi Present slot 0x7FF9B71BEEE0 (0x1E31BC20000 -> 0x7FF9B7139430).
+[12/06/2026 14:09:44] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BBE0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:44] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BBE0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:44] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:44] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:44] Shellcode initialization complete:
+[12/06/2026 14:09:44] Shellcode initialization complete:
+[12/06/2026 14:09:44]   - Inject address: 0x7FF9B71BDD00
+[12/06/2026 14:09:44]   - Inject address: 0x7FF9B71BDD00
+[12/06/2026 14:09:44]   - Original target: 0x7FF9B717F9A0
+[12/06/2026 14:09:44]   - Original target: 0x7FF9B717F9A0
+[12/06/2026 14:09:44]   - Entrypoint: 0x1E3D2A82540
+[12/06/2026 14:09:44]   - Entrypoint: 0x1E3D2A82540
+[12/06/2026 14:09:44] Successfully initializated shellcode
+
+[12/06/2026 14:09:44] Successfully initializated shellcode
+
+[12/06/2026 14:09:44] Probing slot 4/12 at 0x7FF9B71BDD00 -> 0x7FF9B717F9A0 (dxgi.dll).
+[12/06/2026 14:09:44] Probing slot 4/12 at 0x7FF9B71BDD00 -> 0x7FF9B717F9A0 (dxgi.dll).
+[12/06/2026 14:09:45] Slot 0x7FF9B71BDD00 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:09:45] Slot 0x7FF9B71BDD00 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:09:45] Restoring shared dxgi Present slot 0x7FF9B71BDD00 (0x1E31BC20000 -> 0x7FF9B717F9A0).
+[12/06/2026 14:09:45] Restoring shared dxgi Present slot 0x7FF9B71BDD00 (0x1E31BC20000 -> 0x7FF9B717F9A0).
+[12/06/2026 14:09:46] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BBE0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:46] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BBE0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:46] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:46] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:46] Shellcode initialization complete:
+[12/06/2026 14:09:46] Shellcode initialization complete:
+[12/06/2026 14:09:46]   - Inject address: 0x7FF9B71BD6C8
+[12/06/2026 14:09:46]   - Inject address: 0x7FF9B71BD6C8
+[12/06/2026 14:09:46]   - Original target: 0x7FF9B7109000
+[12/06/2026 14:09:46]   - Original target: 0x7FF9B7109000
+[12/06/2026 14:09:46]   - Entrypoint: 0x1E3D2A82540
+[12/06/2026 14:09:46]   - Entrypoint: 0x1E3D2A82540
+[12/06/2026 14:09:46] Successfully initializated shellcode
+
+[12/06/2026 14:09:46] Successfully initializated shellcode
+
+[12/06/2026 14:09:46] Probing slot 5/12 at 0x7FF9B71BD6C8 -> 0x7FF9B7109000 (dxgi.dll).
+[12/06/2026 14:09:46] Probing slot 5/12 at 0x7FF9B71BD6C8 -> 0x7FF9B7109000 (dxgi.dll).
+[12/06/2026 14:09:46] Module initialization complete:
+[12/06/2026 14:09:46] Module initialization complete:
+[12/06/2026 14:09:46]   - Shellcode Status: 3
+[12/06/2026 14:09:46]   - Shellcode Status: 3
+[12/06/2026 14:09:46]   - Shellcode Return: 1
+[12/06/2026 14:09:46]   - Shellcode Return: 1
+[12/06/2026 14:09:46] Successfully initialized module
+
+[12/06/2026 14:09:46] Successfully initialized module
+
+[12/06/2026 14:09:46] Restoring shared dxgi Present slot 0x7FF9B71BD6C8 (0x1E31BC20000 -> 0x7FF9B7109000).
+[12/06/2026 14:09:46] Restoring shared dxgi Present slot 0x7FF9B71BD6C8 (0x1E31BC20000 -> 0x7FF9B7109000).
+[12/06/2026 14:09:46] ========================================
+[12/06/2026 14:09:46] ========================================
+[12/06/2026 14:09:46]   [SUCCESS] Injected Kazei.dll into target!
+[12/06/2026 14:09:46]   [SUCCESS] Injected Kazei.dll into target!
+[12/06/2026 14:09:46] ========================================
+[12/06/2026 14:09:46] ========================================
+[12/06/2026 14:09:52] Error: Missing parameters, auto resorting to Kazei.dll
+[12/06/2026 14:09:52] Error: Missing parameters, auto resorting to Kazei.dll
+[12/06/2026 14:09:52] Starting driver installation
+[12/06/2026 14:09:52] Starting driver installation
+[12/06/2026 14:09:52] Successfully opened driver handle
+
+[12/06/2026 14:09:52] Successfully opened driver handle
+
+[12/06/2026 14:09:52] [dbg] NtQueryObject st=0xC00000BB
+[12/06/2026 14:09:52] [dbg] NtQueryObject st=0xC00000BB
+[12/06/2026 14:09:52] [dbg] NtDevIoctl bytes: 4C 8B D1 B8 07 00 00 00
+[12/06/2026 14:09:52] [dbg] NtDevIoctl bytes: 4C 8B D1 B8 07 00 00 00
+[12/06/2026 14:09:52] [dbg] handle=0000000000000174 fileType=0 sizeof(c_command)=144 seed=0x94EBA124
+[12/06/2026 14:09:52] [dbg] handle=0000000000000174 fileType=0 sizeof(c_command)=144 seed=0x94EBA124
+[12/06/2026 14:09:52] Searching for process
+[12/06/2026 14:09:52] Searching for process
+[12/06/2026 14:09:52] Process PID: 6780
+[12/06/2026 14:09:52] Process PID: 6780
+[12/06/2026 14:09:52] kernel open_process OK (driver)
+[12/06/2026 14:09:52] kernel open_process OK (driver)
+[12/06/2026 14:09:52] Handle: 184
+[12/06/2026 14:09:52] Handle: 184
+[12/06/2026 14:09:52] [dbg] get_eprocess pid=6780
+[12/06/2026 14:09:52] [dbg] get_eprocess pid=6780
+[12/06/2026 14:09:52] [dbg] status=0x00000000 m_process=FFFF80863436E080 m_pid=6780 completed=1
+[12/06/2026 14:09:52] [dbg] status=0x00000000 m_process=FFFF80863436E080 m_pid=6780 completed=1
+[12/06/2026 14:09:52] EProcess: ffff80863436e080
+[12/06/2026 14:09:52] EProcess: ffff80863436e080
+[12/06/2026 14:09:52] Base Address: 7ff6950d0000
+[12/06/2026 14:09:52] Base Address: 7ff6950d0000
+[12/06/2026 14:09:52] [dbg] get_dtb source=1 base=0x7FF6950D0000 dtb=0x43E2DF000 status=0x00000000
+[12/06/2026 14:09:52] [dbg] get_dtb source=1 base=0x7FF6950D0000 dtb=0x43E2DF000 status=0x00000000
+[12/06/2026 14:09:52] Found DTB: 43e2df000, MS: 0.000042
+[12/06/2026 14:09:52] Found DTB: 43e2df000, MS: 0.000042
+[12/06/2026 14:09:52] Successfully found process (kernel path: open_process+get_eprocess+get_base+get_dtb)
+
+[12/06/2026 14:09:52] Successfully found process (kernel path: open_process+get_eprocess+get_base+get_dtb)
+
+[12/06/2026 14:09:52] Starting payload mapping process
+[12/06/2026 14:09:52] Starting payload mapping process
+[12/06/2026 14:09:52] Successfully loaded file: Kazei.dll (Size: 0x226600)
+[12/06/2026 14:09:52] Successfully loaded file: Kazei.dll (Size: 0x226600)
+[12/06/2026 14:09:52] [dbg] allocate_virtual status=0x00000000 addr=0x1E3D2E70000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:52] [dbg] allocate_virtual status=0x00000000 addr=0x1E3D2E70000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:52] PE allocated at: 0x1e3d2e70000, Size=0x3ed000
+[12/06/2026 14:09:52] PE allocated at: 0x1e3d2e70000, Size=0x3ed000
+[12/06/2026 14:09:52] PE page at: 0x434c69000, Size=0x1000
+[12/06/2026 14:09:52] PE page at: 0x434c69000, Size=0x1000
+[12/06/2026 14:09:52] Import module KERNEL32.dll             local 0x7ff9bc8e0000 remote 0x7ff9bc8e0000
+[12/06/2026 14:09:52] Import module KERNEL32.dll             local 0x7ff9bc8e0000 remote 0x7ff9bc8e0000
+[12/06/2026 14:09:52] Import module USER32.dll               local 0x7ff9bca80000 remote 0x7ff9bca80000
+[12/06/2026 14:09:52] Import module USER32.dll               local 0x7ff9bca80000 remote 0x7ff9bca80000
+[12/06/2026 14:09:52] Import module SHELL32.dll              local 0x7ff9bad60000 remote 0x7ff9bad60000
+[12/06/2026 14:09:52] Import module SHELL32.dll              local 0x7ff9bad60000 remote 0x7ff9bad60000
+[12/06/2026 14:09:52] Import module WINMM.dll                local 0x7ff9a71d0000 remote 0x7ff9a71d0000
+[12/06/2026 14:09:52] Import module WINMM.dll                local 0x7ff9a71d0000 remote 0x7ff9a71d0000
+[12/06/2026 14:09:52] Import module IMM32.dll                local 0x7ff9bc9b0000 remote 0x7ff9bc9b0000
+[12/06/2026 14:09:52] Import module IMM32.dll                local 0x7ff9bc9b0000 remote 0x7ff9bc9b0000
+[12/06/2026 14:09:52] Processed 175 imports from 5 modules
+[12/06/2026 14:09:52] Processed 175 imports from 5 modules
+[12/06/2026 14:09:52] No delayed imports to resolve
+[12/06/2026 14:09:52] No delayed imports to resolve
+[12/06/2026 14:09:52] Wrote section .text    (0x000002715E6B1460 -> 0x000001E3D2E71000)
+[12/06/2026 14:09:52] Wrote section .text    (0x000002715E6B1460 -> 0x000001E3D2E71000)
+[12/06/2026 14:09:52] Wrote section .rdata   (0x000002715E781060 -> 0x000001E3D2F41000)
+[12/06/2026 14:09:52] Wrote section .rdata   (0x000002715E781060 -> 0x000001E3D2F41000)
+[12/06/2026 14:09:52] Wrote section .data    (0x000002715E8C8C60 -> 0x000001E3D3089000)
+[12/06/2026 14:09:52] Wrote section .data    (0x000002715E8C8C60 -> 0x000001E3D3089000)
+[12/06/2026 14:09:52] Wrote section .pdata   (0x000002715E8CAE60 -> 0x000001E3D324E000)
+[12/06/2026 14:09:52] Wrote section .pdata   (0x000002715E8CAE60 -> 0x000001E3D324E000)
+[12/06/2026 14:09:52] Wrote section _RDATA   (0x000002715E8D4060 -> 0x000001E3D3258000)
+[12/06/2026 14:09:52] Wrote section _RDATA   (0x000002715E8D4060 -> 0x000001E3D3258000)
+[12/06/2026 14:09:52] Wrote section .fptable (0x000002715E8D6460 -> 0x000001E3D325B000)
+[12/06/2026 14:09:52] Wrote section .fptable (0x000002715E8D6460 -> 0x000001E3D325B000)
+[12/06/2026 14:09:52] Wrote section .reloc   (0x000002715E8D6660 -> 0x000001E3D325C000)
+[12/06/2026 14:09:52] Wrote section .reloc   (0x000002715E8D6660 -> 0x000001E3D325C000)
+[12/06/2026 14:09:52] Processed 1813 relocations
+[12/06/2026 14:09:52] Processed 1813 relocations
+[12/06/2026 14:09:52] Entry bytes: 40 53 41 54 41 55 48 83 EC 30 48 8B D9 4D 8B E1 
+[12/06/2026 14:09:52] Entry bytes: 40 53 41 54 41 55 48 83 EC 30 48 8B D9 4D 8B E1 
+[12/06/2026 14:09:52] Module preparation completed successfully
+
+[12/06/2026 14:09:52] Module preparation completed successfully
+
+[12/06/2026 14:09:52] No Present pointer in hook data yet.
+[12/06/2026 14:09:52] No Present pointer in hook data yet.
+[12/06/2026 14:09:52] Locating IDXGISwapChain::Present in the target.
+[12/06/2026 14:09:52] Locating IDXGISwapChain::Present in the target.
+[12/06/2026 14:09:56] 12 Present/Present1 candidate slot(s) queued.
+[12/06/2026 14:09:56] 12 Present/Present1 candidate slot(s) queued.
+[12/06/2026 14:09:56] Waiting for module initialization
+[12/06/2026 14:09:56] Waiting for module initialization
+[12/06/2026 14:09:56] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BD20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:56] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BD20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:56] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BDD0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:56] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BDD0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:56] Shellcode initialization complete:
+[12/06/2026 14:09:56] Shellcode initialization complete:
+[12/06/2026 14:09:56]   - Inject address: 0x7FF9B71BF498
+[12/06/2026 14:09:56]   - Inject address: 0x7FF9B71BF498
+[12/06/2026 14:09:56]   - Original target: 0x7FF9B7187FB0
+[12/06/2026 14:09:56]   - Original target: 0x7FF9B7187FB0
+[12/06/2026 14:09:56]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:09:56]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:09:56] Successfully initializated shellcode
+
+[12/06/2026 14:09:56] Successfully initializated shellcode
+
+[12/06/2026 14:09:56] Probing slot 1/12 at 0x7FF9B71BF498 -> 0x7FF9B7187FB0 (dxgi.dll).
+[12/06/2026 14:09:56] Probing slot 1/12 at 0x7FF9B71BF498 -> 0x7FF9B7187FB0 (dxgi.dll).
+[12/06/2026 14:09:57] Slot 0x7FF9B71BF498 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:09:57] Slot 0x7FF9B71BF498 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:09:57] Restoring shared dxgi Present slot 0x7FF9B71BF498 (0x1E31BDD0000 -> 0x7FF9B7187FB0).
+[12/06/2026 14:09:57] Restoring shared dxgi Present slot 0x7FF9B71BF498 (0x1E31BDD0000 -> 0x7FF9B7187FB0).
+[12/06/2026 14:09:57] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BD20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:57] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BD20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:57] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BDD0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:57] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BDD0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:57] Shellcode initialization complete:
+[12/06/2026 14:09:57] Shellcode initialization complete:
+[12/06/2026 14:09:57]   - Inject address: 0x7FF9B71BB258
+[12/06/2026 14:09:57]   - Inject address: 0x7FF9B71BB258
+[12/06/2026 14:09:57]   - Original target: 0x7FF9B717CC30
+[12/06/2026 14:09:57]   - Original target: 0x7FF9B717CC30
+[12/06/2026 14:09:57]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:09:57]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:09:57] Successfully initializated shellcode
+
+[12/06/2026 14:09:57] Successfully initializated shellcode
+
+[12/06/2026 14:09:57] Probing slot 2/12 at 0x7FF9B71BB258 -> 0x7FF9B717CC30 (dxgi.dll).
+[12/06/2026 14:09:57] Probing slot 2/12 at 0x7FF9B71BB258 -> 0x7FF9B717CC30 (dxgi.dll).
+[12/06/2026 14:09:59] Slot 0x7FF9B71BB258 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:09:59] Slot 0x7FF9B71BB258 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:09:59] Restoring shared dxgi Present slot 0x7FF9B71BB258 (0x1E31BDD0000 -> 0x7FF9B717CC30).
+[12/06/2026 14:09:59] Restoring shared dxgi Present slot 0x7FF9B71BB258 (0x1E31BDD0000 -> 0x7FF9B717CC30).
+[12/06/2026 14:09:59] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BD20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:59] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BD20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:59] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BDD0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:59] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BDD0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:09:59] Shellcode initialization complete:
+[12/06/2026 14:09:59] Shellcode initialization complete:
+[12/06/2026 14:09:59]   - Inject address: 0x7FF9B71BB060
+[12/06/2026 14:09:59]   - Inject address: 0x7FF9B71BB060
+[12/06/2026 14:09:59]   - Original target: 0x7FF9B71127C0
+[12/06/2026 14:09:59]   - Original target: 0x7FF9B71127C0
+[12/06/2026 14:09:59]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:09:59]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:09:59] Successfully initializated shellcode
+
+[12/06/2026 14:09:59] Successfully initializated shellcode
+
+[12/06/2026 14:09:59] Probing slot 3/12 at 0x7FF9B71BB060 -> 0x7FF9B71127C0 (dxgi.dll).
+[12/06/2026 14:09:59] Probing slot 3/12 at 0x7FF9B71BB060 -> 0x7FF9B71127C0 (dxgi.dll).
+[12/06/2026 14:10:01] Slot 0x7FF9B71BB060 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:01] Slot 0x7FF9B71BB060 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:01] Restoring shared dxgi Present slot 0x7FF9B71BB060 (0x1E31BDD0000 -> 0x7FF9B71127C0).
+[12/06/2026 14:10:01] Restoring shared dxgi Present slot 0x7FF9B71BB060 (0x1E31BDD0000 -> 0x7FF9B71127C0).
+[12/06/2026 14:10:01] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BD20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:01] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BD20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:01] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BDD0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:01] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BDD0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:01] Shellcode initialization complete:
+[12/06/2026 14:10:01] Shellcode initialization complete:
+[12/06/2026 14:10:01]   - Inject address: 0x7FF9B71BEDC0
+[12/06/2026 14:10:01]   - Inject address: 0x7FF9B71BEDC0
+[12/06/2026 14:10:01]   - Original target: 0x7FF9B710F110
+[12/06/2026 14:10:01]   - Original target: 0x7FF9B710F110
+[12/06/2026 14:10:01]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:01]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:01] Successfully initializated shellcode
+
+[12/06/2026 14:10:01] Successfully initializated shellcode
+
+[12/06/2026 14:10:01] Probing slot 4/12 at 0x7FF9B71BEDC0 -> 0x7FF9B710F110 (dxgi.dll).
+[12/06/2026 14:10:01] Probing slot 4/12 at 0x7FF9B71BEDC0 -> 0x7FF9B710F110 (dxgi.dll).
+[12/06/2026 14:10:02] Slot 0x7FF9B71BEDC0 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:02] Slot 0x7FF9B71BEDC0 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:02] Restoring shared dxgi Present slot 0x7FF9B71BEDC0 (0x1E31BDD0000 -> 0x7FF9B710F110).
+[12/06/2026 14:10:02] Restoring shared dxgi Present slot 0x7FF9B71BEDC0 (0x1E31BDD0000 -> 0x7FF9B710F110).
+[12/06/2026 14:10:03] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BD20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:03] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BD20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:03] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BDD0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:03] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BDD0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:03] Shellcode initialization complete:
+[12/06/2026 14:10:03] Shellcode initialization complete:
+[12/06/2026 14:10:03]   - Inject address: 0x7FF9B71BEEE0
+[12/06/2026 14:10:03]   - Inject address: 0x7FF9B71BEEE0
+[12/06/2026 14:10:03]   - Original target: 0x7FF9B7139430
+[12/06/2026 14:10:03]   - Original target: 0x7FF9B7139430
+[12/06/2026 14:10:03]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:03]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:03] Successfully initializated shellcode
+
+[12/06/2026 14:10:03] Successfully initializated shellcode
+
+[12/06/2026 14:10:03] Probing slot 5/12 at 0x7FF9B71BEEE0 -> 0x7FF9B7139430 (dxgi.dll).
+[12/06/2026 14:10:03] Probing slot 5/12 at 0x7FF9B71BEEE0 -> 0x7FF9B7139430 (dxgi.dll).
+[12/06/2026 14:10:04] Slot 0x7FF9B71BEEE0 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:04] Slot 0x7FF9B71BEEE0 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:04] Restoring shared dxgi Present slot 0x7FF9B71BEEE0 (0x1E31BDD0000 -> 0x7FF9B7139430).
+[12/06/2026 14:10:04] Restoring shared dxgi Present slot 0x7FF9B71BEEE0 (0x1E31BDD0000 -> 0x7FF9B7139430).
+[12/06/2026 14:10:04] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BD20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:04] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BD20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:04] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BDD0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:04] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BDD0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:04] Shellcode initialization complete:
+[12/06/2026 14:10:04] Shellcode initialization complete:
+[12/06/2026 14:10:04]   - Inject address: 0x7FF9B71BDD00
+[12/06/2026 14:10:04]   - Inject address: 0x7FF9B71BDD00
+[12/06/2026 14:10:04]   - Original target: 0x7FF9B717F9A0
+[12/06/2026 14:10:04]   - Original target: 0x7FF9B717F9A0
+[12/06/2026 14:10:04]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:04]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:04] Successfully initializated shellcode
+
+[12/06/2026 14:10:04] Successfully initializated shellcode
+
+[12/06/2026 14:10:04] Probing slot 6/12 at 0x7FF9B71BDD00 -> 0x7FF9B717F9A0 (dxgi.dll).
+[12/06/2026 14:10:04] Probing slot 6/12 at 0x7FF9B71BDD00 -> 0x7FF9B717F9A0 (dxgi.dll).
+[12/06/2026 14:10:06] Slot 0x7FF9B71BDD00 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:06] Slot 0x7FF9B71BDD00 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:06] Restoring shared dxgi Present slot 0x7FF9B71BDD00 (0x1E31BDD0000 -> 0x7FF9B717F9A0).
+[12/06/2026 14:10:06] Restoring shared dxgi Present slot 0x7FF9B71BDD00 (0x1E31BDD0000 -> 0x7FF9B717F9A0).
+[12/06/2026 14:10:06] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BD20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:06] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BD20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:06] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BDD0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:06] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BDD0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:06] Shellcode initialization complete:
+[12/06/2026 14:10:06] Shellcode initialization complete:
+[12/06/2026 14:10:06]   - Inject address: 0x7FF9B71BB430
+[12/06/2026 14:10:06]   - Inject address: 0x7FF9B71BB430
+[12/06/2026 14:10:06]   - Original target: 0x7FF9B71466B0
+[12/06/2026 14:10:06]   - Original target: 0x7FF9B71466B0
+[12/06/2026 14:10:06]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:06]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:06] Successfully initializated shellcode
+
+[12/06/2026 14:10:06] Successfully initializated shellcode
+
+[12/06/2026 14:10:06] Probing slot 7/12 at 0x7FF9B71BB430 -> 0x7FF9B71466B0 (dxgi.dll).
+[12/06/2026 14:10:06] Probing slot 7/12 at 0x7FF9B71BB430 -> 0x7FF9B71466B0 (dxgi.dll).
+[12/06/2026 14:10:07] Slot 0x7FF9B71BB430 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:07] Slot 0x7FF9B71BB430 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:07] Restoring shared dxgi Present slot 0x7FF9B71BB430 (0x1E31BDD0000 -> 0x7FF9B71466B0).
+[12/06/2026 14:10:07] Restoring shared dxgi Present slot 0x7FF9B71BB430 (0x1E31BDD0000 -> 0x7FF9B71466B0).
+[12/06/2026 14:10:08] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BD20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:08] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BD20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:08] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BDD0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:08] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BDD0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:08] Shellcode initialization complete:
+[12/06/2026 14:10:08] Shellcode initialization complete:
+[12/06/2026 14:10:08]   - Inject address: 0x7FF9B71BD570
+[12/06/2026 14:10:08]   - Inject address: 0x7FF9B71BD570
+[12/06/2026 14:10:08]   - Original target: 0x7FF9B7187F80
+[12/06/2026 14:10:08]   - Original target: 0x7FF9B7187F80
+[12/06/2026 14:10:08]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:08]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:08] Successfully initializated shellcode
+
+[12/06/2026 14:10:08] Successfully initializated shellcode
+
+[12/06/2026 14:10:08] Probing slot 8/12 at 0x7FF9B71BD570 -> 0x7FF9B7187F80 (dxgi.dll).
+[12/06/2026 14:10:08] Probing slot 8/12 at 0x7FF9B71BD570 -> 0x7FF9B7187F80 (dxgi.dll).
+[12/06/2026 14:10:09] Slot 0x7FF9B71BD570 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:09] Slot 0x7FF9B71BD570 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:09] Restoring shared dxgi Present slot 0x7FF9B71BD570 (0x1E31BDD0000 -> 0x7FF9B7187F80).
+[12/06/2026 14:10:09] Restoring shared dxgi Present slot 0x7FF9B71BD570 (0x1E31BDD0000 -> 0x7FF9B7187F80).
+[12/06/2026 14:10:09] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BD20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:09] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BD20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:09] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BDD0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:09] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BDD0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:09] Shellcode initialization complete:
+[12/06/2026 14:10:09] Shellcode initialization complete:
+[12/06/2026 14:10:09]   - Inject address: 0x7FF9B71BD638
+[12/06/2026 14:10:09]   - Inject address: 0x7FF9B71BD638
+[12/06/2026 14:10:09]   - Original target: 0x7FF9B7180FD0
+[12/06/2026 14:10:09]   - Original target: 0x7FF9B7180FD0
+[12/06/2026 14:10:09]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:09]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:09] Successfully initializated shellcode
+
+[12/06/2026 14:10:09] Successfully initializated shellcode
+
+[12/06/2026 14:10:09] Probing slot 9/12 at 0x7FF9B71BD638 -> 0x7FF9B7180FD0 (dxgi.dll).
+[12/06/2026 14:10:09] Probing slot 9/12 at 0x7FF9B71BD638 -> 0x7FF9B7180FD0 (dxgi.dll).
+[12/06/2026 14:10:11] Slot 0x7FF9B71BD638 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:11] Slot 0x7FF9B71BD638 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:11] Restoring shared dxgi Present slot 0x7FF9B71BD638 (0x1E31BDD0000 -> 0x7FF9B7180FD0).
+[12/06/2026 14:10:11] Restoring shared dxgi Present slot 0x7FF9B71BD638 (0x1E31BDD0000 -> 0x7FF9B7180FD0).
+[12/06/2026 14:10:11] [dbg] allocate_virtual status=0x00000000 addr=0x1E31B9D0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:11] [dbg] allocate_virtual status=0x00000000 addr=0x1E31B9D0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:11] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BA20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:11] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BA20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:11] Shellcode initialization complete:
+[12/06/2026 14:10:11] Shellcode initialization complete:
+[12/06/2026 14:10:11]   - Inject address: 0x7FF9B71C0690
+[12/06/2026 14:10:11]   - Inject address: 0x7FF9B71C0690
+[12/06/2026 14:10:11]   - Original target: 0x7FF9B7109000
+[12/06/2026 14:10:11]   - Original target: 0x7FF9B7109000
+[12/06/2026 14:10:11]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:11]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:11] Successfully initializated shellcode
+
+[12/06/2026 14:10:11] Successfully initializated shellcode
+
+[12/06/2026 14:10:11] Probing slot 10/12 at 0x7FF9B71C0690 -> 0x7FF9B7109000 (dxgi.dll).
+[12/06/2026 14:10:11] Probing slot 10/12 at 0x7FF9B71C0690 -> 0x7FF9B7109000 (dxgi.dll).
+[12/06/2026 14:10:13] Slot 0x7FF9B71C0690 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:13] Slot 0x7FF9B71C0690 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:13] Restoring shared dxgi Present slot 0x7FF9B71C0690 (0x1E31BA20000 -> 0x7FF9B7109000).
+[12/06/2026 14:10:13] Restoring shared dxgi Present slot 0x7FF9B71C0690 (0x1E31BA20000 -> 0x7FF9B7109000).
+[12/06/2026 14:10:13] [dbg] allocate_virtual status=0x00000000 addr=0x1E31B9D0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:13] [dbg] allocate_virtual status=0x00000000 addr=0x1E31B9D0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:13] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BA20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:13] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BA20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:13] Shellcode initialization complete:
+[12/06/2026 14:10:13] Shellcode initialization complete:
+[12/06/2026 14:10:13]   - Inject address: 0x7FF9B71BF508
+[12/06/2026 14:10:13]   - Inject address: 0x7FF9B71BF508
+[12/06/2026 14:10:13]   - Original target: 0x7FF9B714A710
+[12/06/2026 14:10:13]   - Original target: 0x7FF9B714A710
+[12/06/2026 14:10:13]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:13]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:13] Successfully initializated shellcode
+
+[12/06/2026 14:10:13] Successfully initializated shellcode
+
+[12/06/2026 14:10:13] Probing slot 11/12 at 0x7FF9B71BF508 -> 0x7FF9B714A710 (dxgi.dll).
+[12/06/2026 14:10:13] Probing slot 11/12 at 0x7FF9B71BF508 -> 0x7FF9B714A710 (dxgi.dll).
+[12/06/2026 14:10:14] Slot 0x7FF9B71BF508 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:14] Slot 0x7FF9B71BF508 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:14] Restoring shared dxgi Present slot 0x7FF9B71BF508 (0x1E31BA20000 -> 0x7FF9B714A710).
+[12/06/2026 14:10:14] Restoring shared dxgi Present slot 0x7FF9B71BF508 (0x1E31BA20000 -> 0x7FF9B714A710).
+[12/06/2026 14:10:15] [dbg] allocate_virtual status=0x00000000 addr=0x1E31B9D0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:15] [dbg] allocate_virtual status=0x00000000 addr=0x1E31B9D0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:15] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BA20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:15] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BA20000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:15] Shellcode initialization complete:
+[12/06/2026 14:10:15] Shellcode initialization complete:
+[12/06/2026 14:10:15]   - Inject address: 0x7FF9B71BB2C8
+[12/06/2026 14:10:15]   - Inject address: 0x7FF9B71BB2C8
+[12/06/2026 14:10:15]   - Original target: 0x7FF9B717FCD0
+[12/06/2026 14:10:15]   - Original target: 0x7FF9B717FCD0
+[12/06/2026 14:10:15]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:15]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:15] Successfully initializated shellcode
+
+[12/06/2026 14:10:15] Successfully initializated shellcode
+
+[12/06/2026 14:10:15] Probing slot 12/12 at 0x7FF9B71BB2C8 -> 0x7FF9B717FCD0 (dxgi.dll).
+[12/06/2026 14:10:15] Probing slot 12/12 at 0x7FF9B71BB2C8 -> 0x7FF9B717FCD0 (dxgi.dll).
+[12/06/2026 14:10:16] Slot 0x7FF9B71BB2C8 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:16] Slot 0x7FF9B71BB2C8 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:16] Restoring shared dxgi Present slot 0x7FF9B71BB2C8 (0x1E31BA20000 -> 0x7FF9B717FCD0).
+[12/06/2026 14:10:16] Restoring shared dxgi Present slot 0x7FF9B71BB2C8 (0x1E31BA20000 -> 0x7FF9B717FCD0).
+[12/06/2026 14:10:16] No startup was observed across 12 verified slot patch(es).
+[12/06/2026 14:10:16] No startup was observed across 12 verified slot patch(es).
+[12/06/2026 14:10:16] Keep the game window open and focused: Unity stops presenting while minimized,
+[12/06/2026 14:10:16] Keep the game window open and focused: Unity stops presenting while minimized,
+[12/06/2026 14:10:16] and a minimized or occluded window means Present never fires. Nothing was left behind.
+[12/06/2026 14:10:16] and a minimized or occluded window means Present never fires. Nothing was left behind.
+[12/06/2026 14:10:16] Failed to run shellcode.
+[12/06/2026 14:10:16] Failed to run shellcode.
+[12/06/2026 14:10:27] Starting driver installation
+[12/06/2026 14:10:27] Starting driver installation
+[12/06/2026 14:10:27] Successfully opened driver handle
+
+[12/06/2026 14:10:27] Successfully opened driver handle
+
+[12/06/2026 14:10:27] [dbg] NtQueryObject st=0xC00000BB
+[12/06/2026 14:10:27] [dbg] NtQueryObject st=0xC00000BB
+[12/06/2026 14:10:27] [dbg] NtDevIoctl bytes: 4C 8B D1 B8 07 00 00 00
+[12/06/2026 14:10:27] [dbg] NtDevIoctl bytes: 4C 8B D1 B8 07 00 00 00
+[12/06/2026 14:10:27] [dbg] handle=0000000000000178 fileType=0 sizeof(c_command)=144 seed=0x94EBA124
+[12/06/2026 14:10:27] [dbg] handle=0000000000000178 fileType=0 sizeof(c_command)=144 seed=0x94EBA124
+[12/06/2026 14:10:27] Searching for process
+[12/06/2026 14:10:27] Searching for process
+[12/06/2026 14:10:27] Process PID: 6780
+[12/06/2026 14:10:27] Process PID: 6780
+[12/06/2026 14:10:27] kernel open_process OK (driver)
+[12/06/2026 14:10:27] kernel open_process OK (driver)
+[12/06/2026 14:10:27] Handle: 17c
+[12/06/2026 14:10:27] Handle: 17c
+[12/06/2026 14:10:27] [dbg] get_eprocess pid=6780
+[12/06/2026 14:10:27] [dbg] get_eprocess pid=6780
+[12/06/2026 14:10:27] [dbg] status=0x00000000 m_process=FFFF80863436E080 m_pid=6780 completed=1
+[12/06/2026 14:10:27] [dbg] status=0x00000000 m_process=FFFF80863436E080 m_pid=6780 completed=1
+[12/06/2026 14:10:27] EProcess: ffff80863436e080
+[12/06/2026 14:10:27] EProcess: ffff80863436e080
+[12/06/2026 14:10:27] Base Address: 7ff6950d0000
+[12/06/2026 14:10:27] Base Address: 7ff6950d0000
+[12/06/2026 14:10:27] [dbg] get_dtb source=1 base=0x7FF6950D0000 dtb=0x43E2DF000 status=0x00000000
+[12/06/2026 14:10:27] [dbg] get_dtb source=1 base=0x7FF6950D0000 dtb=0x43E2DF000 status=0x00000000
+[12/06/2026 14:10:27] Found DTB: 43e2df000, MS: 0.015361
+[12/06/2026 14:10:27] Found DTB: 43e2df000, MS: 0.015361
+[12/06/2026 14:10:27] Successfully found process (kernel path: open_process+get_eprocess+get_base+get_dtb)
+
+[12/06/2026 14:10:27] Successfully found process (kernel path: open_process+get_eprocess+get_base+get_dtb)
+
+[12/06/2026 14:10:27] Starting payload mapping process
+[12/06/2026 14:10:27] Starting payload mapping process
+[12/06/2026 14:10:27] Successfully loaded file: C:\Users\sa543\Downloads\RobRun\RobRun\Kazei.dll (Size: 0x226600)
+[12/06/2026 14:10:27] Successfully loaded file: C:\Users\sa543\Downloads\RobRun\RobRun\Kazei.dll (Size: 0x226600)
+[12/06/2026 14:10:27] [dbg] allocate_virtual status=0x00000000 addr=0x1E3D2E70000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:27] [dbg] allocate_virtual status=0x00000000 addr=0x1E3D2E70000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:27] PE allocated at: 0x1e3d2e70000, Size=0x3ed000
+[12/06/2026 14:10:27] PE allocated at: 0x1e3d2e70000, Size=0x3ed000
+[12/06/2026 14:10:27] PE page at: 0x39372d000, Size=0x1000
+[12/06/2026 14:10:27] PE page at: 0x39372d000, Size=0x1000
+[12/06/2026 14:10:27] Import module KERNEL32.dll             local 0x7ff9bc8e0000 remote 0x7ff9bc8e0000
+[12/06/2026 14:10:27] Import module KERNEL32.dll             local 0x7ff9bc8e0000 remote 0x7ff9bc8e0000
+[12/06/2026 14:10:27] Import module USER32.dll               local 0x7ff9bca80000 remote 0x7ff9bca80000
+[12/06/2026 14:10:27] Import module USER32.dll               local 0x7ff9bca80000 remote 0x7ff9bca80000
+[12/06/2026 14:10:27] Import module SHELL32.dll              local 0x7ff9bad60000 remote 0x7ff9bad60000
+[12/06/2026 14:10:27] Import module SHELL32.dll              local 0x7ff9bad60000 remote 0x7ff9bad60000
+[12/06/2026 14:10:27] Import module WINMM.dll                local 0x7ff9a71d0000 remote 0x7ff9a71d0000
+[12/06/2026 14:10:27] Import module WINMM.dll                local 0x7ff9a71d0000 remote 0x7ff9a71d0000
+[12/06/2026 14:10:27] Import module IMM32.dll                local 0x7ff9bc9b0000 remote 0x7ff9bc9b0000
+[12/06/2026 14:10:27] Import module IMM32.dll                local 0x7ff9bc9b0000 remote 0x7ff9bc9b0000
+[12/06/2026 14:10:27] Processed 175 imports from 5 modules
+[12/06/2026 14:10:27] Processed 175 imports from 5 modules
+[12/06/2026 14:10:27] No delayed imports to resolve
+[12/06/2026 14:10:27] No delayed imports to resolve
+[12/06/2026 14:10:27] Wrote section .text    (0x000001783921E460 -> 0x000001E3D2E71000)
+[12/06/2026 14:10:27] Wrote section .text    (0x000001783921E460 -> 0x000001E3D2E71000)
+[12/06/2026 14:10:27] Wrote section .rdata   (0x00000178392EE060 -> 0x000001E3D2F41000)
+[12/06/2026 14:10:27] Wrote section .rdata   (0x00000178392EE060 -> 0x000001E3D2F41000)
+[12/06/2026 14:10:27] Wrote section .data    (0x0000017839435C60 -> 0x000001E3D3089000)
+[12/06/2026 14:10:27] Wrote section .data    (0x0000017839435C60 -> 0x000001E3D3089000)
+[12/06/2026 14:10:27] Wrote section .pdata   (0x0000017839437E60 -> 0x000001E3D324E000)
+[12/06/2026 14:10:27] Wrote section .pdata   (0x0000017839437E60 -> 0x000001E3D324E000)
+[12/06/2026 14:10:27] Wrote section _RDATA   (0x0000017839441060 -> 0x000001E3D3258000)
+[12/06/2026 14:10:27] Wrote section _RDATA   (0x0000017839441060 -> 0x000001E3D3258000)
+[12/06/2026 14:10:27] Wrote section .fptable (0x0000017839443460 -> 0x000001E3D325B000)
+[12/06/2026 14:10:27] Wrote section .fptable (0x0000017839443460 -> 0x000001E3D325B000)
+[12/06/2026 14:10:27] Wrote section .reloc   (0x0000017839443660 -> 0x000001E3D325C000)
+[12/06/2026 14:10:27] Wrote section .reloc   (0x0000017839443660 -> 0x000001E3D325C000)
+[12/06/2026 14:10:27] Processed 1813 relocations
+[12/06/2026 14:10:27] Processed 1813 relocations
+[12/06/2026 14:10:27] Entry bytes: 40 53 41 54 41 55 48 83 EC 30 48 8B D9 4D 8B E1 
+[12/06/2026 14:10:27] Entry bytes: 40 53 41 54 41 55 48 83 EC 30 48 8B D9 4D 8B E1 
+[12/06/2026 14:10:27] Module preparation completed successfully
+
+[12/06/2026 14:10:27] Module preparation completed successfully
+
+[12/06/2026 14:10:27] No Present pointer in hook data yet.
+[12/06/2026 14:10:27] No Present pointer in hook data yet.
+[12/06/2026 14:10:27] Locating IDXGISwapChain::Present in the target.
+[12/06/2026 14:10:27] Locating IDXGISwapChain::Present in the target.
+[12/06/2026 14:10:32] 12 Present/Present1 candidate slot(s) queued.
+[12/06/2026 14:10:32] 12 Present/Present1 candidate slot(s) queued.
+[12/06/2026 14:10:32] Waiting for module initialization
+[12/06/2026 14:10:32] Waiting for module initialization
+[12/06/2026 14:10:32] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:32] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:32] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:32] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:32] Shellcode initialization complete:
+[12/06/2026 14:10:32] Shellcode initialization complete:
+[12/06/2026 14:10:32]   - Inject address: 0x7FF9B71BF498
+[12/06/2026 14:10:32]   - Inject address: 0x7FF9B71BF498
+[12/06/2026 14:10:32]   - Original target: 0x7FF9B7187FB0
+[12/06/2026 14:10:32]   - Original target: 0x7FF9B7187FB0
+[12/06/2026 14:10:32]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:32]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:32] Successfully initializated shellcode
+
+[12/06/2026 14:10:32] Successfully initializated shellcode
+
+[12/06/2026 14:10:32] Probing slot 1/12 at 0x7FF9B71BF498 -> 0x7FF9B7187FB0 (dxgi.dll).
+[12/06/2026 14:10:32] Probing slot 1/12 at 0x7FF9B71BF498 -> 0x7FF9B7187FB0 (dxgi.dll).
+[12/06/2026 14:10:33] Slot 0x7FF9B71BF498 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:33] Slot 0x7FF9B71BF498 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:33] Restoring shared dxgi Present slot 0x7FF9B71BF498 (0x1E31BC10000 -> 0x7FF9B7187FB0).
+[12/06/2026 14:10:33] Restoring shared dxgi Present slot 0x7FF9B71BF498 (0x1E31BC10000 -> 0x7FF9B7187FB0).
+[12/06/2026 14:10:33] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:33] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:33] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:33] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:33] Shellcode initialization complete:
+[12/06/2026 14:10:33] Shellcode initialization complete:
+[12/06/2026 14:10:33]   - Inject address: 0x7FF9B71BB258
+[12/06/2026 14:10:33]   - Inject address: 0x7FF9B71BB258
+[12/06/2026 14:10:33]   - Original target: 0x7FF9B717CC30
+[12/06/2026 14:10:33]   - Original target: 0x7FF9B717CC30
+[12/06/2026 14:10:33]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:33]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:33] Successfully initializated shellcode
+
+[12/06/2026 14:10:33] Successfully initializated shellcode
+
+[12/06/2026 14:10:33] Probing slot 2/12 at 0x7FF9B71BB258 -> 0x7FF9B717CC30 (dxgi.dll).
+[12/06/2026 14:10:33] Probing slot 2/12 at 0x7FF9B71BB258 -> 0x7FF9B717CC30 (dxgi.dll).
+[12/06/2026 14:10:35] Slot 0x7FF9B71BB258 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:35] Slot 0x7FF9B71BB258 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:35] Restoring shared dxgi Present slot 0x7FF9B71BB258 (0x1E31BC10000 -> 0x7FF9B717CC30).
+[12/06/2026 14:10:35] Restoring shared dxgi Present slot 0x7FF9B71BB258 (0x1E31BC10000 -> 0x7FF9B717CC30).
+[12/06/2026 14:10:35] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:35] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:35] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:35] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:35] Shellcode initialization complete:
+[12/06/2026 14:10:35] Shellcode initialization complete:
+[12/06/2026 14:10:35]   - Inject address: 0x7FF9B71BB060
+[12/06/2026 14:10:35]   - Inject address: 0x7FF9B71BB060
+[12/06/2026 14:10:35]   - Original target: 0x7FF9B71127C0
+[12/06/2026 14:10:35]   - Original target: 0x7FF9B71127C0
+[12/06/2026 14:10:35]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:35]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:35] Successfully initializated shellcode
+
+[12/06/2026 14:10:35] Successfully initializated shellcode
+
+[12/06/2026 14:10:35] Probing slot 3/12 at 0x7FF9B71BB060 -> 0x7FF9B71127C0 (dxgi.dll).
+[12/06/2026 14:10:35] Probing slot 3/12 at 0x7FF9B71BB060 -> 0x7FF9B71127C0 (dxgi.dll).
+[12/06/2026 14:10:37] Slot 0x7FF9B71BB060 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:37] Slot 0x7FF9B71BB060 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:37] Restoring shared dxgi Present slot 0x7FF9B71BB060 (0x1E31BC10000 -> 0x7FF9B71127C0).
+[12/06/2026 14:10:37] Restoring shared dxgi Present slot 0x7FF9B71BB060 (0x1E31BC10000 -> 0x7FF9B71127C0).
+[12/06/2026 14:10:37] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:37] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:37] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:37] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:37] Shellcode initialization complete:
+[12/06/2026 14:10:37] Shellcode initialization complete:
+[12/06/2026 14:10:37]   - Inject address: 0x7FF9B71BEDC0
+[12/06/2026 14:10:37]   - Inject address: 0x7FF9B71BEDC0
+[12/06/2026 14:10:37]   - Original target: 0x7FF9B710F110
+[12/06/2026 14:10:37]   - Original target: 0x7FF9B710F110
+[12/06/2026 14:10:37]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:37]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:37] Successfully initializated shellcode
+
+[12/06/2026 14:10:37] Successfully initializated shellcode
+
+[12/06/2026 14:10:37] Probing slot 4/12 at 0x7FF9B71BEDC0 -> 0x7FF9B710F110 (dxgi.dll).
+[12/06/2026 14:10:37] Probing slot 4/12 at 0x7FF9B71BEDC0 -> 0x7FF9B710F110 (dxgi.dll).
+[12/06/2026 14:10:38] Slot 0x7FF9B71BEDC0 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:38] Slot 0x7FF9B71BEDC0 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:38] Restoring shared dxgi Present slot 0x7FF9B71BEDC0 (0x1E31BC10000 -> 0x7FF9B710F110).
+[12/06/2026 14:10:38] Restoring shared dxgi Present slot 0x7FF9B71BEDC0 (0x1E31BC10000 -> 0x7FF9B710F110).
+[12/06/2026 14:10:38] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:38] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:39] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:39] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:39] Shellcode initialization complete:
+[12/06/2026 14:10:39] Shellcode initialization complete:
+[12/06/2026 14:10:39]   - Inject address: 0x7FF9B71BEEE0
+[12/06/2026 14:10:39]   - Inject address: 0x7FF9B71BEEE0
+[12/06/2026 14:10:39]   - Original target: 0x7FF9B7139430
+[12/06/2026 14:10:39]   - Original target: 0x7FF9B7139430
+[12/06/2026 14:10:39]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:39]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:39] Successfully initializated shellcode
+
+[12/06/2026 14:10:39] Successfully initializated shellcode
+
+[12/06/2026 14:10:39] Probing slot 5/12 at 0x7FF9B71BEEE0 -> 0x7FF9B7139430 (dxgi.dll).
+[12/06/2026 14:10:39] Probing slot 5/12 at 0x7FF9B71BEEE0 -> 0x7FF9B7139430 (dxgi.dll).
+[12/06/2026 14:10:40] Slot 0x7FF9B71BEEE0 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:40] Slot 0x7FF9B71BEEE0 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:40] Restoring shared dxgi Present slot 0x7FF9B71BEEE0 (0x1E31BC10000 -> 0x7FF9B7139430).
+[12/06/2026 14:10:40] Restoring shared dxgi Present slot 0x7FF9B71BEEE0 (0x1E31BC10000 -> 0x7FF9B7139430).
+[12/06/2026 14:10:40] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:40] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:40] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:40] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:40] Shellcode initialization complete:
+[12/06/2026 14:10:40] Shellcode initialization complete:
+[12/06/2026 14:10:40]   - Inject address: 0x7FF9B71BDD00
+[12/06/2026 14:10:40]   - Inject address: 0x7FF9B71BDD00
+[12/06/2026 14:10:40]   - Original target: 0x7FF9B717F9A0
+[12/06/2026 14:10:40]   - Original target: 0x7FF9B717F9A0
+[12/06/2026 14:10:40]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:40]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:40] Successfully initializated shellcode
+
+[12/06/2026 14:10:40] Successfully initializated shellcode
+
+[12/06/2026 14:10:40] Probing slot 6/12 at 0x7FF9B71BDD00 -> 0x7FF9B717F9A0 (dxgi.dll).
+[12/06/2026 14:10:40] Probing slot 6/12 at 0x7FF9B71BDD00 -> 0x7FF9B717F9A0 (dxgi.dll).
+[12/06/2026 14:10:42] Slot 0x7FF9B71BDD00 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:42] Slot 0x7FF9B71BDD00 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:42] Restoring shared dxgi Present slot 0x7FF9B71BDD00 (0x1E31BC10000 -> 0x7FF9B717F9A0).
+[12/06/2026 14:10:42] Restoring shared dxgi Present slot 0x7FF9B71BDD00 (0x1E31BC10000 -> 0x7FF9B717F9A0).
+[12/06/2026 14:10:42] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:42] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:42] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:42] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:42] Shellcode initialization complete:
+[12/06/2026 14:10:42] Shellcode initialization complete:
+[12/06/2026 14:10:42]   - Inject address: 0x7FF9B71BB430
+[12/06/2026 14:10:42]   - Inject address: 0x7FF9B71BB430
+[12/06/2026 14:10:42]   - Original target: 0x7FF9B71466B0
+[12/06/2026 14:10:42]   - Original target: 0x7FF9B71466B0
+[12/06/2026 14:10:42]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:42]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:42] Successfully initializated shellcode
+
+[12/06/2026 14:10:42] Successfully initializated shellcode
+
+[12/06/2026 14:10:42] Probing slot 7/12 at 0x7FF9B71BB430 -> 0x7FF9B71466B0 (dxgi.dll).
+[12/06/2026 14:10:42] Probing slot 7/12 at 0x7FF9B71BB430 -> 0x7FF9B71466B0 (dxgi.dll).
+[12/06/2026 14:10:43] Slot 0x7FF9B71BB430 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:43] Slot 0x7FF9B71BB430 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:43] Restoring shared dxgi Present slot 0x7FF9B71BB430 (0x1E31BC10000 -> 0x7FF9B71466B0).
+[12/06/2026 14:10:43] Restoring shared dxgi Present slot 0x7FF9B71BB430 (0x1E31BC10000 -> 0x7FF9B71466B0).
+[12/06/2026 14:10:44] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:44] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:44] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:44] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:44] Shellcode initialization complete:
+[12/06/2026 14:10:44] Shellcode initialization complete:
+[12/06/2026 14:10:44]   - Inject address: 0x7FF9B71BD570
+[12/06/2026 14:10:44]   - Inject address: 0x7FF9B71BD570
+[12/06/2026 14:10:44]   - Original target: 0x7FF9B7187F80
+[12/06/2026 14:10:44]   - Original target: 0x7FF9B7187F80
+[12/06/2026 14:10:44]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:44]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:44] Successfully initializated shellcode
+
+[12/06/2026 14:10:44] Successfully initializated shellcode
+
+[12/06/2026 14:10:44] Probing slot 8/12 at 0x7FF9B71BD570 -> 0x7FF9B7187F80 (dxgi.dll).
+[12/06/2026 14:10:44] Probing slot 8/12 at 0x7FF9B71BD570 -> 0x7FF9B7187F80 (dxgi.dll).
+[12/06/2026 14:10:45] Slot 0x7FF9B71BD570 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:45] Slot 0x7FF9B71BD570 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:45] Restoring shared dxgi Present slot 0x7FF9B71BD570 (0x1E31BC10000 -> 0x7FF9B7187F80).
+[12/06/2026 14:10:45] Restoring shared dxgi Present slot 0x7FF9B71BD570 (0x1E31BC10000 -> 0x7FF9B7187F80).
+[12/06/2026 14:10:45] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:45] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:45] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:45] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:45] Shellcode initialization complete:
+[12/06/2026 14:10:45] Shellcode initialization complete:
+[12/06/2026 14:10:45]   - Inject address: 0x7FF9B71BD638
+[12/06/2026 14:10:45]   - Inject address: 0x7FF9B71BD638
+[12/06/2026 14:10:45]   - Original target: 0x7FF9B7180FD0
+[12/06/2026 14:10:45]   - Original target: 0x7FF9B7180FD0
+[12/06/2026 14:10:45]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:45]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:45] Successfully initializated shellcode
+
+[12/06/2026 14:10:45] Successfully initializated shellcode
+
+[12/06/2026 14:10:45] Probing slot 9/12 at 0x7FF9B71BD638 -> 0x7FF9B7180FD0 (dxgi.dll).
+[12/06/2026 14:10:45] Probing slot 9/12 at 0x7FF9B71BD638 -> 0x7FF9B7180FD0 (dxgi.dll).
+[12/06/2026 14:10:47] Slot 0x7FF9B71BD638 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:47] Slot 0x7FF9B71BD638 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:47] Restoring shared dxgi Present slot 0x7FF9B71BD638 (0x1E31BC10000 -> 0x7FF9B7180FD0).
+[12/06/2026 14:10:47] Restoring shared dxgi Present slot 0x7FF9B71BD638 (0x1E31BC10000 -> 0x7FF9B7180FD0).
+[12/06/2026 14:10:47] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:47] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:47] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:47] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:47] Shellcode initialization complete:
+[12/06/2026 14:10:47] Shellcode initialization complete:
+[12/06/2026 14:10:47]   - Inject address: 0x7FF9B71C0690
+[12/06/2026 14:10:47]   - Inject address: 0x7FF9B71C0690
+[12/06/2026 14:10:47]   - Original target: 0x7FF9B7109000
+[12/06/2026 14:10:47]   - Original target: 0x7FF9B7109000
+[12/06/2026 14:10:47]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:47]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:47] Successfully initializated shellcode
+
+[12/06/2026 14:10:47] Successfully initializated shellcode
+
+[12/06/2026 14:10:47] Probing slot 10/12 at 0x7FF9B71C0690 -> 0x7FF9B7109000 (dxgi.dll).
+[12/06/2026 14:10:47] Probing slot 10/12 at 0x7FF9B71C0690 -> 0x7FF9B7109000 (dxgi.dll).
+[12/06/2026 14:10:49] Slot 0x7FF9B71C0690 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:49] Slot 0x7FF9B71C0690 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:49] Restoring shared dxgi Present slot 0x7FF9B71C0690 (0x1E31BC10000 -> 0x7FF9B7109000).
+[12/06/2026 14:10:49] Restoring shared dxgi Present slot 0x7FF9B71C0690 (0x1E31BC10000 -> 0x7FF9B7109000).
+[12/06/2026 14:10:49] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:49] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:49] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:49] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:49] Shellcode initialization complete:
+[12/06/2026 14:10:49] Shellcode initialization complete:
+[12/06/2026 14:10:49]   - Inject address: 0x7FF9B71BF508
+[12/06/2026 14:10:49]   - Inject address: 0x7FF9B71BF508
+[12/06/2026 14:10:49]   - Original target: 0x7FF9B714A710
+[12/06/2026 14:10:49]   - Original target: 0x7FF9B714A710
+[12/06/2026 14:10:49]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:49]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:49] Successfully initializated shellcode
+
+[12/06/2026 14:10:49] Successfully initializated shellcode
+
+[12/06/2026 14:10:49] Probing slot 11/12 at 0x7FF9B71BF508 -> 0x7FF9B714A710 (dxgi.dll).
+[12/06/2026 14:10:49] Probing slot 11/12 at 0x7FF9B71BF508 -> 0x7FF9B714A710 (dxgi.dll).
+[12/06/2026 14:10:50] Slot 0x7FF9B71BF508 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:50] Slot 0x7FF9B71BF508 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:50] Restoring shared dxgi Present slot 0x7FF9B71BF508 (0x1E31BC10000 -> 0x7FF9B714A710).
+[12/06/2026 14:10:50] Restoring shared dxgi Present slot 0x7FF9B71BF508 (0x1E31BC10000 -> 0x7FF9B714A710).
+[12/06/2026 14:10:51] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:51] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC00000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:51] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:51] [dbg] allocate_virtual status=0x00000000 addr=0x1E31BC10000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:10:51] Shellcode initialization complete:
+[12/06/2026 14:10:51] Shellcode initialization complete:
+[12/06/2026 14:10:51]   - Inject address: 0x7FF9B71BB2C8
+[12/06/2026 14:10:51]   - Inject address: 0x7FF9B71BB2C8
+[12/06/2026 14:10:51]   - Original target: 0x7FF9B717FCD0
+[12/06/2026 14:10:51]   - Original target: 0x7FF9B717FCD0
+[12/06/2026 14:10:51]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:51]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:10:51] Successfully initializated shellcode
+
+[12/06/2026 14:10:51] Successfully initializated shellcode
+
+[12/06/2026 14:10:51] Probing slot 12/12 at 0x7FF9B71BB2C8 -> 0x7FF9B717FCD0 (dxgi.dll).
+[12/06/2026 14:10:51] Probing slot 12/12 at 0x7FF9B71BB2C8 -> 0x7FF9B717FCD0 (dxgi.dll).
+[12/06/2026 14:10:52] Slot 0x7FF9B71BB2C8 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:52] Slot 0x7FF9B71BB2C8 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:10:52] Restoring shared dxgi Present slot 0x7FF9B71BB2C8 (0x1E31BC10000 -> 0x7FF9B717FCD0).
+[12/06/2026 14:10:52] Restoring shared dxgi Present slot 0x7FF9B71BB2C8 (0x1E31BC10000 -> 0x7FF9B717FCD0).
+[12/06/2026 14:10:52] No startup was observed across 12 verified slot patch(es).
+[12/06/2026 14:10:52] No startup was observed across 12 verified slot patch(es).
+[12/06/2026 14:10:52] Keep the game window open and focused: Unity stops presenting while minimized,
+[12/06/2026 14:10:52] Keep the game window open and focused: Unity stops presenting while minimized,
+[12/06/2026 14:10:52] and a minimized or occluded window means Present never fires. Nothing was left behind.
+[12/06/2026 14:10:52] and a minimized or occluded window means Present never fires. Nothing was left behind.
+[12/06/2026 14:10:52] Failed to run shellcode.
+[12/06/2026 14:10:52] Failed to run shellcode.
+[12/06/2026 14:12:06] Starting driver installation
+[12/06/2026 14:12:06] Starting driver installation
+[12/06/2026 14:12:06] Successfully opened driver handle
+
+[12/06/2026 14:12:06] Successfully opened driver handle
+
+[12/06/2026 14:12:06] [dbg] NtQueryObject st=0xC00000BB
+[12/06/2026 14:12:06] [dbg] NtQueryObject st=0xC00000BB
+[12/06/2026 14:12:06] [dbg] NtDevIoctl bytes: 4C 8B D1 B8 07 00 00 00
+[12/06/2026 14:12:06] [dbg] NtDevIoctl bytes: 4C 8B D1 B8 07 00 00 00
+[12/06/2026 14:12:06] [dbg] handle=000000000000014C fileType=0 sizeof(c_command)=144 seed=0x94EBA124
+[12/06/2026 14:12:06] [dbg] handle=000000000000014C fileType=0 sizeof(c_command)=144 seed=0x94EBA124
+[12/06/2026 14:12:06] Searching for process
+[12/06/2026 14:12:06] Searching for process
+[12/06/2026 14:12:06] Process PID: 6780
+[12/06/2026 14:12:06] Process PID: 6780
+[12/06/2026 14:12:06] kernel open_process OK (driver)
+[12/06/2026 14:12:06] kernel open_process OK (driver)
+[12/06/2026 14:12:06] Handle: 150
+[12/06/2026 14:12:06] Handle: 150
+[12/06/2026 14:12:06] [dbg] get_eprocess pid=6780
+[12/06/2026 14:12:06] [dbg] get_eprocess pid=6780
+[12/06/2026 14:12:06] [dbg] status=0x00000000 m_process=FFFF80863436E080 m_pid=6780 completed=1
+[12/06/2026 14:12:06] [dbg] status=0x00000000 m_process=FFFF80863436E080 m_pid=6780 completed=1
+[12/06/2026 14:12:06] EProcess: ffff80863436e080
+[12/06/2026 14:12:06] EProcess: ffff80863436e080
+[12/06/2026 14:12:06] Base Address: 7ff6950d0000
+[12/06/2026 14:12:06] Base Address: 7ff6950d0000
+[12/06/2026 14:12:06] [dbg] get_dtb source=1 base=0x7FF6950D0000 dtb=0x43E2DF000 status=0x00000000
+[12/06/2026 14:12:06] [dbg] get_dtb source=1 base=0x7FF6950D0000 dtb=0x43E2DF000 status=0x00000000
+[12/06/2026 14:12:06] Found DTB: 43e2df000, MS: 0.000017
+[12/06/2026 14:12:06] Found DTB: 43e2df000, MS: 0.000017
+[12/06/2026 14:12:06] Successfully found process (kernel path: open_process+get_eprocess+get_base+get_dtb)
+
+[12/06/2026 14:12:06] Successfully found process (kernel path: open_process+get_eprocess+get_base+get_dtb)
+
+[12/06/2026 14:12:06] Starting payload mapping process
+[12/06/2026 14:12:06] Starting payload mapping process
+[12/06/2026 14:12:06] Successfully loaded file: Kazei.dll (Size: 0x226600)
+[12/06/2026 14:12:06] Successfully loaded file: Kazei.dll (Size: 0x226600)
+[12/06/2026 14:12:06] [dbg] allocate_virtual status=0x00000000 addr=0x1E3D2E70000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:06] [dbg] allocate_virtual status=0x00000000 addr=0x1E3D2E70000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:06] PE allocated at: 0x1e3d2e70000, Size=0x3ed000
+[12/06/2026 14:12:06] PE allocated at: 0x1e3d2e70000, Size=0x3ed000
+[12/06/2026 14:12:06] PE page at: 0x1bc719000, Size=0x1000
+[12/06/2026 14:12:06] PE page at: 0x1bc719000, Size=0x1000
+[12/06/2026 14:12:06] Import module KERNEL32.dll             local 0x7ff9bc8e0000 remote 0x7ff9bc8e0000
+[12/06/2026 14:12:06] Import module KERNEL32.dll             local 0x7ff9bc8e0000 remote 0x7ff9bc8e0000
+[12/06/2026 14:12:06] Import module USER32.dll               local 0x7ff9bca80000 remote 0x7ff9bca80000
+[12/06/2026 14:12:06] Import module USER32.dll               local 0x7ff9bca80000 remote 0x7ff9bca80000
+[12/06/2026 14:12:06] Import module SHELL32.dll              local 0x7ff9bad60000 remote 0x7ff9bad60000
+[12/06/2026 14:12:06] Import module SHELL32.dll              local 0x7ff9bad60000 remote 0x7ff9bad60000
+[12/06/2026 14:12:06] Import module WINMM.dll                local 0x7ff9a71d0000 remote 0x7ff9a71d0000
+[12/06/2026 14:12:06] Import module WINMM.dll                local 0x7ff9a71d0000 remote 0x7ff9a71d0000
+[12/06/2026 14:12:06] Import module IMM32.dll                local 0x7ff9bc9b0000 remote 0x7ff9bc9b0000
+[12/06/2026 14:12:06] Import module IMM32.dll                local 0x7ff9bc9b0000 remote 0x7ff9bc9b0000
+[12/06/2026 14:12:06] Processed 175 imports from 5 modules
+[12/06/2026 14:12:06] Processed 175 imports from 5 modules
+[12/06/2026 14:12:06] No delayed imports to resolve
+[12/06/2026 14:12:06] No delayed imports to resolve
+[12/06/2026 14:12:06] Wrote section .text    (0x00000267D572A460 -> 0x000001E3D2E71000)
+[12/06/2026 14:12:06] Wrote section .text    (0x00000267D572A460 -> 0x000001E3D2E71000)
+[12/06/2026 14:12:06] Wrote section .rdata   (0x00000267D57FA060 -> 0x000001E3D2F41000)
+[12/06/2026 14:12:06] Wrote section .rdata   (0x00000267D57FA060 -> 0x000001E3D2F41000)
+[12/06/2026 14:12:06] Wrote section .data    (0x00000267D5941C60 -> 0x000001E3D3089000)
+[12/06/2026 14:12:06] Wrote section .data    (0x00000267D5941C60 -> 0x000001E3D3089000)
+[12/06/2026 14:12:06] Wrote section .pdata   (0x00000267D5943E60 -> 0x000001E3D324E000)
+[12/06/2026 14:12:06] Wrote section .pdata   (0x00000267D5943E60 -> 0x000001E3D324E000)
+[12/06/2026 14:12:06] Wrote section _RDATA   (0x00000267D594D060 -> 0x000001E3D3258000)
+[12/06/2026 14:12:06] Wrote section _RDATA   (0x00000267D594D060 -> 0x000001E3D3258000)
+[12/06/2026 14:12:06] Wrote section .fptable (0x00000267D594F460 -> 0x000001E3D325B000)
+[12/06/2026 14:12:06] Wrote section .fptable (0x00000267D594F460 -> 0x000001E3D325B000)
+[12/06/2026 14:12:06] Wrote section .reloc   (0x00000267D594F660 -> 0x000001E3D325C000)
+[12/06/2026 14:12:06] Wrote section .reloc   (0x00000267D594F660 -> 0x000001E3D325C000)
+[12/06/2026 14:12:06] Processed 1813 relocations
+[12/06/2026 14:12:06] Processed 1813 relocations
+[12/06/2026 14:12:06] Entry bytes: 40 53 41 54 41 55 48 83 EC 30 48 8B D9 4D 8B E1 
+[12/06/2026 14:12:06] Entry bytes: 40 53 41 54 41 55 48 83 EC 30 48 8B D9 4D 8B E1 
+[12/06/2026 14:12:06] Module preparation completed successfully
+
+[12/06/2026 14:12:06] Module preparation completed successfully
+
+[12/06/2026 14:12:06] No Present pointer in hook data yet.
+[12/06/2026 14:12:06] No Present pointer in hook data yet.
+[12/06/2026 14:12:06] Locating IDXGISwapChain::Present in the target.
+[12/06/2026 14:12:06] Locating IDXGISwapChain::Present in the target.
+[12/06/2026 14:12:11] 12 Present/Present1 candidate slot(s) queued.
+[12/06/2026 14:12:11] 12 Present/Present1 candidate slot(s) queued.
+[12/06/2026 14:12:11] Waiting for module initialization
+[12/06/2026 14:12:11] Waiting for module initialization
+[12/06/2026 14:12:11] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:11] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:11] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:11] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:11] Shellcode initialization complete:
+[12/06/2026 14:12:11] Shellcode initialization complete:
+[12/06/2026 14:12:11]   - Inject address: 0x7FF9B71BF498
+[12/06/2026 14:12:11]   - Inject address: 0x7FF9B71BF498
+[12/06/2026 14:12:11]   - Original target: 0x7FF9B7187FB0
+[12/06/2026 14:12:11]   - Original target: 0x7FF9B7187FB0
+[12/06/2026 14:12:11]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:11]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:11] Successfully initializated shellcode
+
+[12/06/2026 14:12:11] Successfully initializated shellcode
+
+[12/06/2026 14:12:11] Probing slot 1/12 at 0x7FF9B71BF498 -> 0x7FF9B7187FB0 (dxgi.dll).
+[12/06/2026 14:12:11] Probing slot 1/12 at 0x7FF9B71BF498 -> 0x7FF9B7187FB0 (dxgi.dll).
+[12/06/2026 14:12:12] Slot 0x7FF9B71BF498 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:12] Slot 0x7FF9B71BF498 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:12] Restoring shared dxgi Present slot 0x7FF9B71BF498 (0x1E0CDFB0000 -> 0x7FF9B7187FB0).
+[12/06/2026 14:12:12] Restoring shared dxgi Present slot 0x7FF9B71BF498 (0x1E0CDFB0000 -> 0x7FF9B7187FB0).
+[12/06/2026 14:12:13] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:13] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:13] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:13] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:13] Shellcode initialization complete:
+[12/06/2026 14:12:13] Shellcode initialization complete:
+[12/06/2026 14:12:13]   - Inject address: 0x7FF9B71BB258
+[12/06/2026 14:12:13]   - Inject address: 0x7FF9B71BB258
+[12/06/2026 14:12:13]   - Original target: 0x7FF9B717CC30
+[12/06/2026 14:12:13]   - Original target: 0x7FF9B717CC30
+[12/06/2026 14:12:13]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:13]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:13] Successfully initializated shellcode
+
+[12/06/2026 14:12:13] Successfully initializated shellcode
+
+[12/06/2026 14:12:13] Probing slot 2/12 at 0x7FF9B71BB258 -> 0x7FF9B717CC30 (dxgi.dll).
+[12/06/2026 14:12:13] Probing slot 2/12 at 0x7FF9B71BB258 -> 0x7FF9B717CC30 (dxgi.dll).
+[12/06/2026 14:12:14] Slot 0x7FF9B71BB258 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:14] Slot 0x7FF9B71BB258 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:14] Restoring shared dxgi Present slot 0x7FF9B71BB258 (0x1E0CDFB0000 -> 0x7FF9B717CC30).
+[12/06/2026 14:12:14] Restoring shared dxgi Present slot 0x7FF9B71BB258 (0x1E0CDFB0000 -> 0x7FF9B717CC30).
+[12/06/2026 14:12:14] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:14] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:14] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:14] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:14] Shellcode initialization complete:
+[12/06/2026 14:12:14] Shellcode initialization complete:
+[12/06/2026 14:12:14]   - Inject address: 0x7FF9B71BB060
+[12/06/2026 14:12:14]   - Inject address: 0x7FF9B71BB060
+[12/06/2026 14:12:14]   - Original target: 0x7FF9B71127C0
+[12/06/2026 14:12:14]   - Original target: 0x7FF9B71127C0
+[12/06/2026 14:12:14]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:14]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:14] Successfully initializated shellcode
+
+[12/06/2026 14:12:14] Successfully initializated shellcode
+
+[12/06/2026 14:12:14] Probing slot 3/12 at 0x7FF9B71BB060 -> 0x7FF9B71127C0 (dxgi.dll).
+[12/06/2026 14:12:14] Probing slot 3/12 at 0x7FF9B71BB060 -> 0x7FF9B71127C0 (dxgi.dll).
+[12/06/2026 14:12:16] Slot 0x7FF9B71BB060 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:16] Slot 0x7FF9B71BB060 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:16] Restoring shared dxgi Present slot 0x7FF9B71BB060 (0x1E0CDFB0000 -> 0x7FF9B71127C0).
+[12/06/2026 14:12:16] Restoring shared dxgi Present slot 0x7FF9B71BB060 (0x1E0CDFB0000 -> 0x7FF9B71127C0).
+[12/06/2026 14:12:16] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:16] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:16] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:16] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:16] Shellcode initialization complete:
+[12/06/2026 14:12:16] Shellcode initialization complete:
+[12/06/2026 14:12:16]   - Inject address: 0x7FF9B71BEDC0
+[12/06/2026 14:12:16]   - Inject address: 0x7FF9B71BEDC0
+[12/06/2026 14:12:16]   - Original target: 0x7FF9B710F110
+[12/06/2026 14:12:16]   - Original target: 0x7FF9B710F110
+[12/06/2026 14:12:16]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:16]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:16] Successfully initializated shellcode
+
+[12/06/2026 14:12:16] Successfully initializated shellcode
+
+[12/06/2026 14:12:16] Probing slot 4/12 at 0x7FF9B71BEDC0 -> 0x7FF9B710F110 (dxgi.dll).
+[12/06/2026 14:12:16] Probing slot 4/12 at 0x7FF9B71BEDC0 -> 0x7FF9B710F110 (dxgi.dll).
+[12/06/2026 14:12:18] Slot 0x7FF9B71BEDC0 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:18] Slot 0x7FF9B71BEDC0 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:18] Restoring shared dxgi Present slot 0x7FF9B71BEDC0 (0x1E0CDFB0000 -> 0x7FF9B710F110).
+[12/06/2026 14:12:18] Restoring shared dxgi Present slot 0x7FF9B71BEDC0 (0x1E0CDFB0000 -> 0x7FF9B710F110).
+[12/06/2026 14:12:18] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:18] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:18] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:18] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:18] Shellcode initialization complete:
+[12/06/2026 14:12:18] Shellcode initialization complete:
+[12/06/2026 14:12:18]   - Inject address: 0x7FF9B71BEEE0
+[12/06/2026 14:12:18]   - Inject address: 0x7FF9B71BEEE0
+[12/06/2026 14:12:18]   - Original target: 0x7FF9B7139430
+[12/06/2026 14:12:18]   - Original target: 0x7FF9B7139430
+[12/06/2026 14:12:18]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:18]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:18] Successfully initializated shellcode
+
+[12/06/2026 14:12:18] Successfully initializated shellcode
+
+[12/06/2026 14:12:18] Probing slot 5/12 at 0x7FF9B71BEEE0 -> 0x7FF9B7139430 (dxgi.dll).
+[12/06/2026 14:12:18] Probing slot 5/12 at 0x7FF9B71BEEE0 -> 0x7FF9B7139430 (dxgi.dll).
+[12/06/2026 14:12:19] Slot 0x7FF9B71BEEE0 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:19] Slot 0x7FF9B71BEEE0 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:19] Restoring shared dxgi Present slot 0x7FF9B71BEEE0 (0x1E0CDFB0000 -> 0x7FF9B7139430).
+[12/06/2026 14:12:19] Restoring shared dxgi Present slot 0x7FF9B71BEEE0 (0x1E0CDFB0000 -> 0x7FF9B7139430).
+[12/06/2026 14:12:20] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:20] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:20] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:20] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:20] Shellcode initialization complete:
+[12/06/2026 14:12:20] Shellcode initialization complete:
+[12/06/2026 14:12:20]   - Inject address: 0x7FF9B71BDD00
+[12/06/2026 14:12:20]   - Inject address: 0x7FF9B71BDD00
+[12/06/2026 14:12:20]   - Original target: 0x7FF9B717F9A0
+[12/06/2026 14:12:20]   - Original target: 0x7FF9B717F9A0
+[12/06/2026 14:12:20]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:20]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:20] Successfully initializated shellcode
+
+[12/06/2026 14:12:20] Successfully initializated shellcode
+
+[12/06/2026 14:12:20] Probing slot 6/12 at 0x7FF9B71BDD00 -> 0x7FF9B717F9A0 (dxgi.dll).
+[12/06/2026 14:12:20] Probing slot 6/12 at 0x7FF9B71BDD00 -> 0x7FF9B717F9A0 (dxgi.dll).
+[12/06/2026 14:12:21] Slot 0x7FF9B71BDD00 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:21] Slot 0x7FF9B71BDD00 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:21] Restoring shared dxgi Present slot 0x7FF9B71BDD00 (0x1E0CDFB0000 -> 0x7FF9B717F9A0).
+[12/06/2026 14:12:21] Restoring shared dxgi Present slot 0x7FF9B71BDD00 (0x1E0CDFB0000 -> 0x7FF9B717F9A0).
+[12/06/2026 14:12:21] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:21] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:21] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:21] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:21] Shellcode initialization complete:
+[12/06/2026 14:12:21] Shellcode initialization complete:
+[12/06/2026 14:12:21]   - Inject address: 0x7FF9B71BB430
+[12/06/2026 14:12:21]   - Inject address: 0x7FF9B71BB430
+[12/06/2026 14:12:21]   - Original target: 0x7FF9B71466B0
+[12/06/2026 14:12:21]   - Original target: 0x7FF9B71466B0
+[12/06/2026 14:12:21]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:21]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:21] Successfully initializated shellcode
+
+[12/06/2026 14:12:21] Successfully initializated shellcode
+
+[12/06/2026 14:12:21] Probing slot 7/12 at 0x7FF9B71BB430 -> 0x7FF9B71466B0 (dxgi.dll).
+[12/06/2026 14:12:21] Probing slot 7/12 at 0x7FF9B71BB430 -> 0x7FF9B71466B0 (dxgi.dll).
+[12/06/2026 14:12:23] Slot 0x7FF9B71BB430 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:23] Slot 0x7FF9B71BB430 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:23] Restoring shared dxgi Present slot 0x7FF9B71BB430 (0x1E0CDFB0000 -> 0x7FF9B71466B0).
+[12/06/2026 14:12:23] Restoring shared dxgi Present slot 0x7FF9B71BB430 (0x1E0CDFB0000 -> 0x7FF9B71466B0).
+[12/06/2026 14:12:23] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:23] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:23] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:23] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:23] Shellcode initialization complete:
+[12/06/2026 14:12:23] Shellcode initialization complete:
+[12/06/2026 14:12:23]   - Inject address: 0x7FF9B71BD570
+[12/06/2026 14:12:23]   - Inject address: 0x7FF9B71BD570
+[12/06/2026 14:12:23]   - Original target: 0x7FF9B7187F80
+[12/06/2026 14:12:23]   - Original target: 0x7FF9B7187F80
+[12/06/2026 14:12:23]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:23]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:23] Successfully initializated shellcode
+
+[12/06/2026 14:12:23] Successfully initializated shellcode
+
+[12/06/2026 14:12:23] Probing slot 8/12 at 0x7FF9B71BD570 -> 0x7FF9B7187F80 (dxgi.dll).
+[12/06/2026 14:12:23] Probing slot 8/12 at 0x7FF9B71BD570 -> 0x7FF9B7187F80 (dxgi.dll).
+[12/06/2026 14:12:25] Slot 0x7FF9B71BD570 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:25] Slot 0x7FF9B71BD570 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:25] Restoring shared dxgi Present slot 0x7FF9B71BD570 (0x1E0CDFB0000 -> 0x7FF9B7187F80).
+[12/06/2026 14:12:25] Restoring shared dxgi Present slot 0x7FF9B71BD570 (0x1E0CDFB0000 -> 0x7FF9B7187F80).
+[12/06/2026 14:12:25] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:25] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:25] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:25] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:25] Shellcode initialization complete:
+[12/06/2026 14:12:25] Shellcode initialization complete:
+[12/06/2026 14:12:25]   - Inject address: 0x7FF9B71BD638
+[12/06/2026 14:12:25]   - Inject address: 0x7FF9B71BD638
+[12/06/2026 14:12:25]   - Original target: 0x7FF9B7180FD0
+[12/06/2026 14:12:25]   - Original target: 0x7FF9B7180FD0
+[12/06/2026 14:12:25]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:25]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:25] Successfully initializated shellcode
+
+[12/06/2026 14:12:25] Successfully initializated shellcode
+
+[12/06/2026 14:12:25] Probing slot 9/12 at 0x7FF9B71BD638 -> 0x7FF9B7180FD0 (dxgi.dll).
+[12/06/2026 14:12:25] Probing slot 9/12 at 0x7FF9B71BD638 -> 0x7FF9B7180FD0 (dxgi.dll).
+[12/06/2026 14:12:26] Slot 0x7FF9B71BD638 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:26] Slot 0x7FF9B71BD638 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:26] Restoring shared dxgi Present slot 0x7FF9B71BD638 (0x1E0CDFB0000 -> 0x7FF9B7180FD0).
+[12/06/2026 14:12:26] Restoring shared dxgi Present slot 0x7FF9B71BD638 (0x1E0CDFB0000 -> 0x7FF9B7180FD0).
+[12/06/2026 14:12:27] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:27] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:27] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:27] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:27] Shellcode initialization complete:
+[12/06/2026 14:12:27] Shellcode initialization complete:
+[12/06/2026 14:12:27]   - Inject address: 0x7FF9B71C0690
+[12/06/2026 14:12:27]   - Inject address: 0x7FF9B71C0690
+[12/06/2026 14:12:27]   - Original target: 0x7FF9B7109000
+[12/06/2026 14:12:27]   - Original target: 0x7FF9B7109000
+[12/06/2026 14:12:27]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:27]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:27] Successfully initializated shellcode
+
+[12/06/2026 14:12:27] Successfully initializated shellcode
+
+[12/06/2026 14:12:27] Probing slot 10/12 at 0x7FF9B71C0690 -> 0x7FF9B7109000 (dxgi.dll).
+[12/06/2026 14:12:27] Probing slot 10/12 at 0x7FF9B71C0690 -> 0x7FF9B7109000 (dxgi.dll).
+[12/06/2026 14:12:28] Slot 0x7FF9B71C0690 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:28] Slot 0x7FF9B71C0690 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:28] Restoring shared dxgi Present slot 0x7FF9B71C0690 (0x1E0CDFB0000 -> 0x7FF9B7109000).
+[12/06/2026 14:12:28] Restoring shared dxgi Present slot 0x7FF9B71C0690 (0x1E0CDFB0000 -> 0x7FF9B7109000).
+[12/06/2026 14:12:28] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:28] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:28] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:28] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:28] Shellcode initialization complete:
+[12/06/2026 14:12:28] Shellcode initialization complete:
+[12/06/2026 14:12:28]   - Inject address: 0x7FF9B71BF508
+[12/06/2026 14:12:28]   - Inject address: 0x7FF9B71BF508
+[12/06/2026 14:12:28]   - Original target: 0x7FF9B714A710
+[12/06/2026 14:12:28]   - Original target: 0x7FF9B714A710
+[12/06/2026 14:12:28]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:28]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:28] Successfully initializated shellcode
+
+[12/06/2026 14:12:28] Successfully initializated shellcode
+
+[12/06/2026 14:12:28] Probing slot 11/12 at 0x7FF9B71BF508 -> 0x7FF9B714A710 (dxgi.dll).
+[12/06/2026 14:12:28] Probing slot 11/12 at 0x7FF9B71BF508 -> 0x7FF9B714A710 (dxgi.dll).
+[12/06/2026 14:12:30] Slot 0x7FF9B71BF508 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:30] Slot 0x7FF9B71BF508 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:30] Restoring shared dxgi Present slot 0x7FF9B71BF508 (0x1E0CDFB0000 -> 0x7FF9B714A710).
+[12/06/2026 14:12:30] Restoring shared dxgi Present slot 0x7FF9B71BF508 (0x1E0CDFB0000 -> 0x7FF9B714A710).
+[12/06/2026 14:12:30] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:30] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDF60000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:30] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:30] [dbg] allocate_virtual status=0x00000000 addr=0x1E0CDFB0000 stage=0 raw=0x00000000 marker=0x5A5A5A5A
+[12/06/2026 14:12:30] Shellcode initialization complete:
+[12/06/2026 14:12:30] Shellcode initialization complete:
+[12/06/2026 14:12:30]   - Inject address: 0x7FF9B71BB2C8
+[12/06/2026 14:12:30]   - Inject address: 0x7FF9B71BB2C8
+[12/06/2026 14:12:30]   - Original target: 0x7FF9B717FCD0
+[12/06/2026 14:12:30]   - Original target: 0x7FF9B717FCD0
+[12/06/2026 14:12:30]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:30]   - Entrypoint: 0x1E3D2E72540
+[12/06/2026 14:12:30] Successfully initializated shellcode
+
+[12/06/2026 14:12:30] Successfully initializated shellcode
+
+[12/06/2026 14:12:30] Probing slot 12/12 at 0x7FF9B71BB2C8 -> 0x7FF9B717FCD0 (dxgi.dll).
+[12/06/2026 14:12:30] Probing slot 12/12 at 0x7FF9B71BB2C8 -> 0x7FF9B717FCD0 (dxgi.dll).
+[12/06/2026 14:12:31] Slot 0x7FF9B71BB2C8 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:31] Slot 0x7FF9B71BB2C8 did not complete in 1.5 s (last status=0).
+[12/06/2026 14:12:31] Restoring shared dxgi Present slot 0x7FF9B71BB2C8 (0x1E0CDFB0000 -> 0x7FF9B717FCD0).
+[12/06/2026 14:12:31] Restoring shared dxgi Present slot 0x7FF9B71BB2C8 (0x1E0CDFB0000 -> 0x7FF9B717FCD0).
+[12/06/2026 14:12:32] No startup was observed across 12 verified slot patch(es).
+[12/06/2026 14:12:32] No startup was observed across 12 verified slot patch(es).
+[12/06/2026 14:12:32] Keep the game window open and focused: Unity stops presenting while minimized,
+[12/06/2026 14:12:32] Keep the game window open and focused: Unity stops presenting while minimized,
+[12/06/2026 14:12:32] and a minimized or occluded window means Present never fires. Nothing was left behind.
+[12/06/2026 14:12:32] and a minimized or occluded window means Present never fires. Nothing was left behind.
+[12/06/2026 14:12:32] Failed to run shellcode.
+[12/06/2026 14:12:32] Failed to run shellcode.

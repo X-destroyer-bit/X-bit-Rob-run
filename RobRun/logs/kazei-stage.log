@@ -1,0 +1,250 @@
+================================================================
+RUN START
+kazei-mapper.exe kazei-driver.sys --nowait 
+[12/06/2026 14:01:02] mode=NORMAL
+[12/06/2026 14:01:02] SIVX64 blocklist checked=0 blocked=0
+[12/06/2026 14:01:02] transport=sivx64 is_sivx=1 hash_ok=1
+[12/06/2026 14:01:02] diagnostics: stop_after=-1 no_wx=0 (KAZEI_MAPPER_FLAGS is honoured)
+[12/06/2026 14:01:02] crash-dump config: CrashDumpEnabled=3 ok
+[12/06/2026 14:01:02] crash-dump config: AutoReboot=0 ok
+[12/06/2026 14:01:02] crash-dump config: LogEvent=1 ok
+[12/06/2026 14:01:02] crash-dump config: Overwrite=1 ok
+[12/06/2026 14:01:02] crash-dump config: AlwaysKeepMemoryDump=0 ok
+[12/06/2026 14:01:02] crash-dump config: minidump dir C:\WINDOWS\Minidump ready
+[12/06/2026 14:01:02] crash-dump config: RegFlushKey ok
+[12/06/2026 14:01:02] STAGE 1 hvci_gate
+[12/06/2026 14:01:02] Loading vulnerable driver
+[12/06/2026 14:01:02] STAGE 2 install_service
+[12/06/2026 14:01:02] Installing service: so42YIom
+[12/06/2026 14:01:02] Installing driver from: \Registry\Machine\System\CurrentControlSet\Services\so42YIom
+[12/06/2026 14:01:02] Driver loaded successfully
+
+[12/06/2026 14:01:02] STAGE 3 transport_present
+[12/06/2026 14:01:02] STAGE 4 driver_initialize
+[12/06/2026 14:01:02] Driver handle: 0x1c4
+[12/06/2026 14:01:02] STAGE 5 dtb_scan
+[12/06/2026 14:01:02] get_dtb: ntoskrnl.exe VA=0xfffff80272800000; every candidate must map it to a PE header
+[12/06/2026 14:01:02] get_dtb: RAM map from registry, 8 ranges
+[12/06/2026 14:01:02] get_dtb: reader probe @0x10000 bulk=1 bulk14=1 bulk10=1 tx14vs10=1 bulk=00000000 s14=00000000 s10=00000000
+[12/06/2026 14:01:02] get_dtb: reader probe @0x856b0000 skipped (bulk=1 sivx64_14=0 sivx64_10=0)
+[12/06/2026 14:01:02] get_dtb: reader probe @0x100000000 bulk=1 bulk14=1 bulk10=1 tx14vs10=1 bulk=5c005500 s14=5c005500 s10=5c005500
+[12/06/2026 14:01:02] get_dtb: bulk reader verified against sivx64; using it for the fast prefilter
+[12/06/2026 14:01:02] get_dtb: transport sivx64 read(0x10000) ok=1 st=0x0
+[12/06/2026 14:01:02] get_dtb: transport sivx64 read(0x100000) ok=1 st=0x0
+[12/06/2026 14:01:02] get_dtb: transport sivx64 read(0x1000000) ok=0 st=0xc00000e6
+[12/06/2026 14:01:02] get_dtb: signature candidate 0x1ae000 accepted (nt PE header)
+[12/06/2026 14:01:02] DTB resolved before install_hook (scan is read-only).
+[12/06/2026 14:01:02] STAGE 6 install_hook
+[12/06/2026 14:01:02] Initializing kernel execution
+[12/06/2026 14:01:02] transport self-test (sivx64): read(0)=1 read(0x10000)=1 read(0x100000)=1 read(0x1000000)=0 ntstatus=0xc00000e6
+[12/06/2026 14:01:02] read-shape: 8B@0x1aef80 ok=0 st=0xc00000e6 val=0x0
+[12/06/2026 14:01:02] read-shape: 4B@0x1aef80 ok=0 st=0xc00000e6
+[12/06/2026 14:01:02] read-shape: 4B@0x1ae000 ok=0 st=0xc00000e6
+[12/06/2026 14:01:02] read-shape: 4K@0x1ae000 ok=0 st=0xc00000e6
+[12/06/2026 14:01:02] System DTB: 0x1ae000
+[12/06/2026 14:01:02] Execution address: VA=0xfffff80273600b90, PA=0x101200b90
+[12/06/2026 14:01:02] Original slot value: 0xfffff80272d3d1a0
+[12/06/2026 14:01:02] beep: trampoline site Beep.sys+0x1010 (scanned, prologue verified)
+[12/06/2026 14:01:02] trampoline bytes: 40 53 48 83 EC 20 4C 8B  (VA=0xfffff80219281010 PA=0x18f000010)
+[12/06/2026 14:01:02] door ctx VA=0xfffff80219281050 (kernel memory) fallback=0xfffff80272d3d1a0 size=0x40 patch=0x68
+[12/06/2026 14:01:02] door io: transport read ok=1 st=0x0 [48 B8 50 10] | section read ok=1 [48 B8 50 10] | want [48 B8 50 10]
+[12/06/2026 14:01:02] Successfully installed execution
+
+[12/06/2026 14:01:02] hook self-test OK: KeGetCurrentIrql=0x0
+[12/06/2026 14:01:02] STAGE 7 uninstall_service
+[12/06/2026 14:01:02] STAGE 8 parse_payload
+[12/06/2026 14:01:02] STAGE 9 allocate_loaded_module
+[12/06/2026 14:01:02] Allocating new loaded module
+[12/06/2026 14:01:02] PsLoadedModuleList PDB at: 0xfffff802736f54c0
+[12/06/2026 14:01:02] PsLoadedModuleList VA: 0xfffff802736f54c0
+[12/06/2026 14:01:02] PsLoadedModuleList: 0xfffff802736f54c0 (flink=0xffff80862566ea20, blink=0xffff808627cbfc20)
+[12/06/2026 14:01:02] Last loaded module: 0xffff808627cbfc20
+[12/06/2026 14:01:02] Loaded module base: VA=0xfffff80200d50000, PA=0x150eec000
+[12/06/2026 14:01:02] Allocated loaded module at: VA=0xffffb9811a722000, PA: 0x150de8000
+
+[12/06/2026 14:01:02] STAGE 10 zero_image
+[12/06/2026 14:01:02] STAGE 11 relocate
+[12/06/2026 14:01:02] Starting image reallocation
+[12/06/2026 14:01:02] Processing block - RVA: 0x15000, Size: 0xc, Records: 2
+[12/06/2026 14:01:02] Successfully completed 1 relocations
+
+[12/06/2026 14:01:02] STAGE 12 map_imports
+[12/06/2026 14:01:02] Starting import mapping
+[12/06/2026 14:01:02] Mapped named import: __C_specific_handler
+[12/06/2026 14:01:02] Mapped named import: __chkstk
+[12/06/2026 14:01:02] Mapped named import: IoDriverObjectType
+[12/06/2026 14:01:02] Mapped named import: ObCreateObject
+[12/06/2026 14:01:02] Import mapping completed successfully
+
+[12/06/2026 14:01:02] STAGE 13 map_delayed_imports
+[12/06/2026 14:01:02] STAGE 14 map_sections
+[12/06/2026 14:01:02] Starting section mapping
+[12/06/2026 14:01:02] Exported section .text at: 0xffffb9811a723000
+[12/06/2026 14:01:02] Exported section .rdata at: 0xffffb9811a72a000
+[12/06/2026 14:01:02] Exported section .data at: 0xffffb9811a72c000
+[12/06/2026 14:01:02] Exported section .pdata at: 0xffffb9811a736000
+[12/06/2026 14:01:02] Exported section .CRT at: 0xffffb9811a737000
+[12/06/2026 14:01:02] Exported section INIT at: 0xffffb9811a738000
+[12/06/2026 14:01:02] Exported section .reloc at: 0xffffb9811a739000
+[12/06/2026 14:01:02] Section mapping completed successfully
+
+[12/06/2026 14:01:02] Entry point found in section: .text
+[12/06/2026 14:01:02] Entry point at: 0xffffb9811a726310
+[12/06/2026 14:01:02] Entry point PTE at: ffffa2dcc08d3930
+[12/06/2026 14:01:02] PTE flags: Present=1 Execute=1 Write=1
+
+[12/06/2026 14:01:02] STAGE 15 pte_preflight
+[12/06/2026 14:01:02] PTE self-check OK: 24/24 image pages are 4KiB and MiGetPteAddress matches the DTB walk
+[12/06/2026 14:01:02] STAGE 16 protect_sections
+[12/06/2026 14:01:02] Applying W^X section protections (W and X are never both set)
+[12/06/2026 14:01:02] invlpg gadget absent in this ntoskrnl; TLB flush skipped (image pages are only executed after the DPC moves to another core)
+[12/06/2026 14:01:02] Section .text: exec=1 write=0 -> RX
+[12/06/2026 14:01:02] Section .rdata: exec=0 write=0 -> RO-NX
+[12/06/2026 14:01:02] Section .data: exec=0 write=1 -> RW-NX
+[12/06/2026 14:01:02] Section .pdata: exec=0 write=0 -> RO-NX
+[12/06/2026 14:01:02] Section .CRT: exec=0 write=0 -> RO-NX
+[12/06/2026 14:01:02] Section INIT: exec=0 write=1 -> RW-NX
+[12/06/2026 14:01:02] Section .reloc: exec=0 write=0 -> RO-NX
+[12/06/2026 14:01:02] STAGE 17 allocate_dpc_context
+[12/06/2026 14:01:02] STAGE 18 find_least_active_core
+[12/06/2026 14:01:02] System has 4 cores (4 active), targeting core 3
+[12/06/2026 14:01:02] Core 3: PRCB=0xffffb9810fde9180, DPC=4294967296, Interrupt=16777220
+
+[12/06/2026 14:01:02] STAGE 19 queue_dpc
+[12/06/2026 14:01:02] Queuing DPC execution on core: 3
+[12/06/2026 14:01:02] Processor number: ffff808628f79e40
+[12/06/2026 14:01:02] Successfully queued execution
+
+[12/06/2026 14:01:02] STAGE 20 wait_for_status
+[12/06/2026 14:01:02] Waiting for module initialization on core
+[12/06/2026 14:01:02] Successfully mapped module on isolated core
+[12/06/2026 14:01:02] dse refused_reason=none
+[12/06/2026 14:01:02] STAGE 21 remove_hook
+[12/06/2026 14:01:02] ========================================
+[12/06/2026 14:01:02]   [SUCCESS] Driver mapped successfully!
+[12/06/2026 14:01:02] ========================================
+================================================================
+RUN START
+kazei-mapper.exe kazei-driver.sys --nowait 
+[12/06/2026 14:12:01] mode=NORMAL
+[12/06/2026 14:12:01] SIVX64 blocklist checked=0 blocked=0
+[12/06/2026 14:12:01] transport=sivx64 is_sivx=1 hash_ok=1
+[12/06/2026 14:12:01] diagnostics: stop_after=-1 no_wx=0 (KAZEI_MAPPER_FLAGS is honoured)
+[12/06/2026 14:12:01] crash-dump config: CrashDumpEnabled=3 ok
+[12/06/2026 14:12:01] crash-dump config: AutoReboot=0 ok
+[12/06/2026 14:12:01] crash-dump config: LogEvent=1 ok
+[12/06/2026 14:12:01] crash-dump config: Overwrite=1 ok
+[12/06/2026 14:12:01] crash-dump config: AlwaysKeepMemoryDump=0 ok
+[12/06/2026 14:12:01] crash-dump config: minidump dir C:\WINDOWS\Minidump ready
+[12/06/2026 14:12:01] crash-dump config: RegFlushKey ok
+[12/06/2026 14:12:01] STAGE 1 hvci_gate
+[12/06/2026 14:12:01] Loading vulnerable driver
+[12/06/2026 14:12:01] STAGE 2 install_service
+[12/06/2026 14:12:01] Installing service: eSuoyMm2
+[12/06/2026 14:12:01] Installing driver from: \Registry\Machine\System\CurrentControlSet\Services\eSuoyMm2
+[12/06/2026 14:12:01] Driver loaded successfully
+
+[12/06/2026 14:12:01] STAGE 3 transport_present
+[12/06/2026 14:12:01] STAGE 4 driver_initialize
+[12/06/2026 14:12:01] Driver handle: 0xc4
+[12/06/2026 14:12:01] STAGE 5 dtb_scan
+[12/06/2026 14:12:01] get_dtb: ntoskrnl.exe VA=0xfffff80272800000; every candidate must map it to a PE header
+[12/06/2026 14:12:01] get_dtb: RAM map from registry, 8 ranges
+[12/06/2026 14:12:01] get_dtb: reader probe @0x10000 bulk=1 bulk14=1 bulk10=1 tx14vs10=1 bulk=00000000 s14=00000000 s10=00000000
+[12/06/2026 14:12:01] get_dtb: reader probe @0x856b0000 bulk=1 bulk14=1 bulk10=1 tx14vs10=1 bulk=c0214782 s14=c0214782 s10=c0214782
+[12/06/2026 14:12:01] get_dtb: reader probe @0x100000000 bulk=1 bulk14=1 bulk10=1 tx14vs10=1 bulk=5c005500 s14=5c005500 s10=5c005500
+[12/06/2026 14:12:01] get_dtb: bulk reader verified against sivx64; using it for the fast prefilter
+[12/06/2026 14:12:01] get_dtb: transport sivx64 read(0x10000) ok=1 st=0x0
+[12/06/2026 14:12:01] get_dtb: transport sivx64 read(0x100000) ok=1 st=0x0
+[12/06/2026 14:12:01] get_dtb: transport sivx64 read(0x1000000) ok=1 st=0x0
+[12/06/2026 14:12:01] get_dtb: signature candidate 0x1ae000 accepted (nt PE header)
+[12/06/2026 14:12:01] DTB resolved before install_hook (scan is read-only).
+[12/06/2026 14:12:01] STAGE 6 install_hook
+[12/06/2026 14:12:01] Initializing kernel execution
+[12/06/2026 14:12:01] transport self-test (sivx64): read(0)=1 read(0x10000)=1 read(0x100000)=1 read(0x1000000)=1 ntstatus=0x0
+[12/06/2026 14:12:01] read-shape: 8B@0x1aef80 ok=0 st=0xc00000e6 val=0x0
+[12/06/2026 14:12:01] read-shape: 4B@0x1aef80 ok=0 st=0xc00000e6
+[12/06/2026 14:12:01] read-shape: 4B@0x1ae000 ok=0 st=0xc00000e6
+[12/06/2026 14:12:01] read-shape: 4K@0x1ae000 ok=0 st=0xc00000e6
+[12/06/2026 14:12:01] System DTB: 0x1ae000
+[12/06/2026 14:12:01] Execution address: VA=0xfffff80273600b90, PA=0x101200b90
+[12/06/2026 14:12:01] Original slot value: 0xfffff80272d3d1a0
+[12/06/2026 14:12:01] beep: trampoline site Beep.sys+0x1010 (scanned, prologue verified)
+[12/06/2026 14:12:01] trampoline bytes: 40 53 48 83 EC 20 4C 8B  (VA=0xfffff80219281010 PA=0x18f000010)
+[12/06/2026 14:12:01] door ctx VA=0xfffff80219281050 (kernel memory) fallback=0xfffff80272d3d1a0 size=0x40 patch=0x68
+[12/06/2026 14:12:01] door io: transport read ok=1 st=0x0 [48 B8 50 10] | section read ok=1 [48 B8 50 10] | want [48 B8 50 10]
+[12/06/2026 14:12:01] Successfully installed execution
+
+[12/06/2026 14:12:01] hook self-test OK: KeGetCurrentIrql=0x0
+[12/06/2026 14:12:01] STAGE 7 uninstall_service
+[12/06/2026 14:12:01] STAGE 8 parse_payload
+[12/06/2026 14:12:01] STAGE 9 allocate_loaded_module
+[12/06/2026 14:12:01] Allocating new loaded module
+[12/06/2026 14:12:01] PsLoadedModuleList PDB at: 0xfffff802736f54c0
+[12/06/2026 14:12:01] PsLoadedModuleList VA: 0xfffff802736f54c0
+[12/06/2026 14:12:01] PsLoadedModuleList: 0xfffff802736f54c0 (flink=0xffff80862566ea20, blink=0xffff80863b8ef4d0)
+[12/06/2026 14:12:01] Last loaded module: 0xffff80863b8ef4d0
+[12/06/2026 14:12:01] Loaded module base: VA=0xfffff802246f0000, PA=0x414601000
+[12/06/2026 14:12:01] Allocated loaded module at: VA=0xffffb9812cec0000, PA: 0x4145e8000
+
+[12/06/2026 14:12:01] STAGE 10 zero_image
+[12/06/2026 14:12:01] STAGE 11 relocate
+[12/06/2026 14:12:01] Starting image reallocation
+[12/06/2026 14:12:01] Processing block - RVA: 0x15000, Size: 0xc, Records: 2
+[12/06/2026 14:12:01] Successfully completed 1 relocations
+
+[12/06/2026 14:12:01] STAGE 12 map_imports
+[12/06/2026 14:12:01] Starting import mapping
+[12/06/2026 14:12:01] Mapped named import: __C_specific_handler
+[12/06/2026 14:12:01] Mapped named import: __chkstk
+[12/06/2026 14:12:01] Mapped named import: IoDriverObjectType
+[12/06/2026 14:12:01] Mapped named import: ObCreateObject
+[12/06/2026 14:12:01] Import mapping completed successfully
+
+[12/06/2026 14:12:01] STAGE 13 map_delayed_imports
+[12/06/2026 14:12:01] STAGE 14 map_sections
+[12/06/2026 14:12:01] Starting section mapping
+[12/06/2026 14:12:01] Exported section .text at: 0xffffb9812cec1000
+[12/06/2026 14:12:01] Exported section .rdata at: 0xffffb9812cec8000
+[12/06/2026 14:12:01] Exported section .data at: 0xffffb9812ceca000
+[12/06/2026 14:12:01] Exported section .pdata at: 0xffffb9812ced4000
+[12/06/2026 14:12:01] Exported section .CRT at: 0xffffb9812ced5000
+[12/06/2026 14:12:01] Exported section INIT at: 0xffffb9812ced6000
+[12/06/2026 14:12:01] Exported section .reloc at: 0xffffb9812ced7000
+[12/06/2026 14:12:01] Section mapping completed successfully
+
+[12/06/2026 14:12:01] Entry point found in section: .text
+[12/06/2026 14:12:01] Entry point at: 0xffffb9812cec4310
+[12/06/2026 14:12:01] Entry point PTE at: ffffa2dcc0967620
+[12/06/2026 14:12:01] PTE flags: Present=1 Execute=1 Write=1
+
+[12/06/2026 14:12:01] STAGE 15 pte_preflight
+[12/06/2026 14:12:01] PTE self-check OK: 24/24 image pages are 4KiB and MiGetPteAddress matches the DTB walk
+[12/06/2026 14:12:01] STAGE 16 protect_sections
+[12/06/2026 14:12:01] Applying W^X section protections (W and X are never both set)
+[12/06/2026 14:12:01] invlpg gadget absent in this ntoskrnl; TLB flush skipped (image pages are only executed after the DPC moves to another core)
+[12/06/2026 14:12:01] Section .text: exec=1 write=0 -> RX
+[12/06/2026 14:12:01] Section .rdata: exec=0 write=0 -> RO-NX
+[12/06/2026 14:12:01] Section .data: exec=0 write=1 -> RW-NX
+[12/06/2026 14:12:01] Section .pdata: exec=0 write=0 -> RO-NX
+[12/06/2026 14:12:01] Section .CRT: exec=0 write=0 -> RO-NX
+[12/06/2026 14:12:01] Section INIT: exec=0 write=1 -> RW-NX
+[12/06/2026 14:12:01] Section .reloc: exec=0 write=0 -> RO-NX
+[12/06/2026 14:12:01] STAGE 17 allocate_dpc_context
+[12/06/2026 14:12:01] STAGE 18 find_least_active_core
+[12/06/2026 14:12:01] System has 4 cores (4 active), targeting core 3
+[12/06/2026 14:12:01] Core 3: PRCB=0xffffb9810fde9180, DPC=4294967296, Interrupt=16777220
+
+[12/06/2026 14:12:01] STAGE 19 queue_dpc
+[12/06/2026 14:12:01] Queuing DPC execution on core: 3
+[12/06/2026 14:12:01] Processor number: ffff808628f79f10
+[12/06/2026 14:12:01] Successfully queued execution
+
+[12/06/2026 14:12:01] STAGE 20 wait_for_status
+[12/06/2026 14:12:01] Waiting for module initialization on core
+[12/06/2026 14:12:01] Successfully mapped module on isolated core
+[12/06/2026 14:12:01] dse refused_reason=none
+[12/06/2026 14:12:01] STAGE 21 remove_hook
+[12/06/2026 14:12:01] ========================================
+[12/06/2026 14:12:01]   [SUCCESS] Driver mapped successfully!
+[12/06/2026 14:12:01] ========================================

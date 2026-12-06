@@ -1,0 +1,56 @@
+[CRITICAL WARNING]
+You MUST restart your PC after closing ROB RUN before launching any other games!
+
+Why is this required?
+• Risk of Account Ban: Anti-Cheats (Vanguard, EAC, BattlEye) may flag leftover drivers.
+• Driver Conflicts: Active drivers remain loaded in memory and can block other games from launching.
+
+MAKE SURE THAT YOU NEVER USE YOUR MAIN STEAM ACCOUNT!
+
+
+
+
+
+HOW TO RUN IT 
+0. Run "1.DisableMemoryIntegrity.bat" then Restart PC
+1. Run "2.Map Driver.bat"
+2. Open ROB RUN
+3. Wait until you are in the Lobby
+4. Run "3.Inject Into Game.bat"
+5. (Optional) When you get banned run "4.Cleaner.bat"
+
+
+
+
+
+
+[CRITICAL WARNING]
+You MUST restart your PC after closing ROB RUN before launching any other games!
+
+Why is this required?
+• Risk of Account Ban: Anti-Cheats (Vanguard, EAC, BattlEye) may flag leftover drivers.
+• Driver Conflicts: Active drivers remain loaded in memory and can block other games from launching.
+
+MAKE SURE THAT YOU NEVER USE YOUR MAIN STEAM ACCOUNT!
+
+
+
+[CRITICAL WARNING]
+You MUST restart your PC after closing ROB RUN before launching any other games!
+
+Why is this required?
+• Risk of Account Ban: Anti-Cheats (Vanguard, EAC, BattlEye) may flag leftover drivers.
+• Driver Conflicts: Active drivers remain loaded in memory and can block other games from launching.
+
+MAKE SURE THAT YOU NEVER USE YOUR MAIN STEAM ACCOUNT!
+
+
+
+[CRITICAL WARNING]
+You MUST restart your PC after closing ROB RUN before launching any other games!
+
+Why is this required?
+• Risk of Account Ban: Anti-Cheats (Vanguard, EAC, BattlEye) may flag leftover drivers.
+• Driver Conflicts: Active drivers remain loaded in memory and can block other games from launching.
+
+MAKE SURE THAT YOU NEVER USE YOUR MAIN STEAM ACCOUNT!
